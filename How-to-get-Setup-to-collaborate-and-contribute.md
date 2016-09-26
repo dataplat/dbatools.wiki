@@ -1,0 +1,3 @@
+Coming soon...
+
+Overview of how to get setup using Visual Studio to develop with PowerShell and contribute on GitHub.
