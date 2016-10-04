@@ -17,3 +17,10 @@ As an example, the different %disk% functions by default filter out some disks (
 * if ($servercount -eq 1 -and $SqlServer.count -eq 1) to handle piping. It's tough. (will expound later)
 
 * Sync-SqlLoginPermissions doesnt have time reports, and other copy commands do. Which ones will report time? Not all fa sho.
+
+* Scripts should use single quotes for strings ('someone') instead of double quotes ("someone"), whenever possible. This cuts down on format. Reserve the use of double quotes for strings where variable replacement is required (ie. "my name is $name").
+
+
+**Links of interest:**
+* Microsofts _Strongly Encouraged Development Guidelines_: [https://msdn.microsoft.com/en-us/library/dd878270(v=vs.85).aspx](https://msdn.microsoft.com/en-us/library/dd878270(v=vs.85).aspx)
+* PowerShell scripting best practices: [https://blogs.technet.microsoft.com/pstips/2014/06/17/powershell-scripting-best-practices/](https://blogs.technet.microsoft.com/pstips/2014/06/17/powershell-scripting-best-practices/)
