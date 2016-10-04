@@ -20,6 +20,9 @@ As an example, the different %disk% functions by default filter out some disks (
 
 * Scripts should use single quotes for strings ('someone') instead of double quotes ("someone"), whenever possible. This cuts down on format. Reserve the use of double quotes for strings where variable replacement is required (ie. "my name is $name").
 
+* Remember to check for supported SQL Server version/edition. If the function only works against SQL Server 2008R2+, the function should check for the presence off that version. The same goes for Editions (express/standard/enterprise, etc.) features.
+
+* Remember to check is a database is available before trying to access it, and not read only before trying to change it.
 
 **Links of interest:**
 * Microsofts _Strongly Encouraged Development Guidelines_: [https://msdn.microsoft.com/en-us/library/dd878270(v=vs.85).aspx](https://msdn.microsoft.com/en-us/library/dd878270(v=vs.85).aspx)
