@@ -77,7 +77,6 @@ As mentioned earlier, when you are working on a new command, you will need to mo
 To avoid committing the psd1, you can either discard the changes (but you'll have to put them back) or simply uncheck the box and don't commit it.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7.5-discard.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7.5-discard.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
-
 <br>&nbsp;
 <h4>Now, commit to branch!</h4>
 One of the best pieces of advice that we've read was "you always have enough time to compose a meaningful commit message." It's true. Please make your summary meaningful. Not necessarily long, just meaningful. We tend to add a description probably once every 20 commits if we can't sum up the commit well in the summary. <a href=https://github.com/sqlcollaborative/dbatools/commits/development>Here's a list of commits</a> to give you an idea of summaries.
