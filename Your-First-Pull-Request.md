@@ -71,20 +71,20 @@ Basically, this is what you'll do if you're working on a new command
 Truth is, it's subjective how often you commit. Sometimes we commit just a few lines, sometimes we commit huge chunks. <a href="http://stackoverflow.com/questions/1039817/git-commit-frequency">This StackOverflow discussion</a> suggests one commit per "logically separate changeset". Other people say do it more often. It's up to you.
 
 <br>&nbsp;
-<h4>But First!</h4>
+<h4>But First</h4>
 As mentioned earlier, when you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which [requires command line knowledge](https://github.com/sqlcollaborative/dbatools/wiki/uncommit-psd1)). 
 
 To avoid committing the psd1, you can either discard the changes (but you'll have to put them back) or simply uncheck the box and don't commit it.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7.5-discard.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7.5-discard.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 <br>&nbsp;
-<h4>Now, commit to branch!</h4>
+<h4>Now, commit to branch</h4>
 One of the best pieces of advice that we've read was "you always have enough time to compose a meaningful commit message." It's true. Please make your summary meaningful. Not necessarily long, just meaningful. We tend to add a description probably once every 20 commits if we can't sum up the commit well in the summary. <a href=https://github.com/sqlcollaborative/dbatools/commits/development>Here's a list of commits</a> to give you an idea of summaries.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 
 <br>&nbsp;
-<h4>Create your pull request!</h4>
+<h4>Create your pull request</h4>
 <a href="https://dbatools.io/wp-content/uploads/2016/07/fork7.png"><img src="https://dbatools.io/wp-content/uploads/2016/07/fork7.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-936" /></a>
 
 CONGRATS! We're so happy that you've decided to join us.
