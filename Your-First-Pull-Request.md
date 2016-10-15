@@ -65,8 +65,6 @@ Please ensure you've read the <a href=https://dbatools.io/join-us/guidelines/>co
 <h4>Commit to branch</h4>
 I think it's subjective how often you commit. Sometimes I commit just a few lines, sometimes I commit huge chunks. <a href="http://stackoverflow.com/questions/1039817/git-commit-frequency">This StackOverflow discussion</a> suggests one commit per "logically separate changeset". Other people say do it more often. It's up to you.
 
-One of the best pieces of advice that I read was "you always have enough time to compose a meaningful commit message." It's true. Please make your summary meaningful. Not necessarily long, just meaningful. I add a description probably once every 20 commits if I can't sum up my commit well in the summary. <a href=https://github.com/sqlcollaborative/dbatools/commits/master>Here's a list of commits</a> to give you an idea of summaries.
-
 <br>&nbsp;
 <h4>But First!</h4>
 If you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which requires command line knowledge). 
@@ -77,6 +75,7 @@ To avoid committing the psd1, you can either discard the changes (but you'll hav
 
 <br>&nbsp;
 <h4>Now, commit to branch!</h4>
+One of the best pieces of advice that I read was "you always have enough time to compose a meaningful commit message." It's true. Please make your summary meaningful. Not necessarily long, just meaningful. I add a description probably once every 20 commits if I can't sum up my commit well in the summary. <a href=https://github.com/sqlcollaborative/dbatools/commits/development>Here's a list of commits</a> to give you an idea of summaries.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 
