@@ -38,22 +38,22 @@ Now you have to download your fork so that you can begin to make changes. Click 
 Remember that where ever you save the project, you will need to import the module from there (ex. <strong>Import-Module C:\GitHub\dbatools\dbatools.psd1</strong>). If you already have dbatools installed, consider uninstalling/deleting it so that you don't get confused.
 
 <h4>Change your base</h4>
-Now that the repo has been cloned, ensure you're starting from the proper branch. We recommend developing from the sqlcollaborative/development branch because that has the latest changes. The master branch only gets updated once a month.
+Now that the repo has been cloned, ensure you're starting from the proper branch. We recommend developing from the sqlcollaborative/development branch because that has the latest changes. The master branch only gets updated once a month. This will also be the branch that you submit your Pull Requests to.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/4-changebase.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/4-changebase.png" alt="2" style="max-width=500px;max-height=600px;"  class="aligncenter size-medium wp-image-932" /></a>
 
 
 <br>&nbsp;
 <h4>Next, make a branch</h4>
-This step is semi-optional. While you <em>can</em> commit straight to your master, the <a href="https://guides.github.com/introduction/flow/">"proper way"</a> and create a branch first. Name your branch something useful like bugfix-agentjobs or feature-orphanedusers.
+While you <em>can</em> commit straight to your master, the <a href="https://guides.github.com/introduction/flow/">"proper way"</a> and create a branch first. Name your branch something useful like bugfix-agentjobs or feature-orphanedusers.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/5-createbranch1.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/5-createbranch1.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-933" /></a>
 
-To learn more about branching, click <a href="http://learngitbranching.js.org/">here</a>.
+To learn more about branching, click <a href="http://learngitbranching.js.org/">here</a>. We find branches extraordinarily useful when we're working on multiple issues. It's a way to isolate your changes and is a really cool thing all around.
 
 <br>&nbsp;
 <h4>Then Publish your branch to your repo</h4>
-Just click Publish. Some <a href="https://sethrobertson.github.io/GitBestPractices/">tutorials</a> say to do this last, but if you would like a code review along the way, the branch will have to be public.
+Just click Publish. Some <a href="https://sethrobertson.github.io/GitBestPractices/">tutorials</a> say to do this last, but we prefer doing it earlier on, if only for disaster recovery.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/6-publish.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/6-publish.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-935" /></a>
 
@@ -61,21 +61,27 @@ Just click Publish. Some <a href="https://sethrobertson.github.io/GitBestPractic
 <h4>Code up a storm</h4>
 Please ensure you've read the <a href=https://dbatools.io/join-us/guidelines/>coding guidelines</a>. Examine some of the functions to get familiar with the way dbatools is coded. If you have questions, we're more than happy to answer! If you're having design questions, don't be afraid to ask. This is a learning experience for all of us and the more SQL PowerShell coders we've got out there, the better!
 
+Basically, this is what you'll do if you're working on a new command
+
+* Add your new command to the *functions* subdirectory, in the format of Verb-DbaNoun.ps1
+* Add your new command name to the list of Functions in FunctionsToExport in dbatools.psd1
+* Reload the module with -Force
+
 <br>&nbsp;
 <h4>Commit to branch</h4>
-I think it's subjective how often you commit. Sometimes I commit just a few lines, sometimes I commit huge chunks. <a href="http://stackoverflow.com/questions/1039817/git-commit-frequency">This StackOverflow discussion</a> suggests one commit per "logically separate changeset". Other people say do it more often. It's up to you.
+Truth is, it's subjective how often you commit. Sometimes we commit just a few lines, sometimes we commit huge chunks. <a href="http://stackoverflow.com/questions/1039817/git-commit-frequency">This StackOverflow discussion</a> suggests one commit per "logically separate changeset". Other people say do it more often. It's up to you.
 
 <br>&nbsp;
 <h4>But First!</h4>
-If you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which [requires command line knowledge](https://github.com/sqlcollaborative/dbatools/wiki/uncommit-psd1)). 
+As mentioned earlier, when you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which [requires command line knowledge](https://github.com/sqlcollaborative/dbatools/wiki/uncommit-psd1)). 
 
-To avoid committing the psd1, you can either discard the changes (but you'll have to put them back) or uncheck the box and  simply don't commit it.
+To avoid committing the psd1, you can either discard the changes (but you'll have to put them back) or simply uncheck the box and don't commit it.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7.5-discard.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7.5-discard.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 
 <br>&nbsp;
 <h4>Now, commit to branch!</h4>
-One of the best pieces of advice that I read was "you always have enough time to compose a meaningful commit message." It's true. Please make your summary meaningful. Not necessarily long, just meaningful. I add a description probably once every 20 commits if I can't sum up my commit well in the summary. <a href=https://github.com/sqlcollaborative/dbatools/commits/development>Here's a list of commits</a> to give you an idea of summaries.
+One of the best pieces of advice that we've read was "you always have enough time to compose a meaningful commit message." It's true. Please make your summary meaningful. Not necessarily long, just meaningful. We tend to add a description probably once every 20 commits if we can't sum up the commit well in the summary. <a href=https://github.com/sqlcollaborative/dbatools/commits/development>Here's a list of commits</a> to give you an idea of summaries.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 
@@ -85,6 +91,11 @@ One of the best pieces of advice that I read was "you always have enough time to
 
 CONGRATS! We're so happy that you've decided to join us.
 
-From here, I'll likely either ask you to make a few changes, or accept the pull the make them myself. There are some style particulars that are hard to convey here, so I'll add them.
+From here, there are a few additional steps
+
+* A code review is performed by Chrissy LeMaire or another member of the code review team
+* QA is performed by Daniel Alexander or another member of the QA team
+* Your Pull Request will be approved after all required changes are performed
+* Your additions will be merged with master during the monthly release cycle!
 
 Thank you for helping to enhance the SQL Server DBA community!
