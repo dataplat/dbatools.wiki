@@ -67,7 +67,7 @@ I think it's subjective how often you commit. Sometimes I commit just a few line
 
 <br>&nbsp;
 <h4>But First!</h4>
-If you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which requires command line knowledge). 
+If you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which [requires command line knowledge](https://github.com/sqlcollaborative/dbatools/wiki/uncommit-psd1)). 
 
 To avoid committing the psd1, you can either discard the changes (but you'll have to put them back) or uncheck the box and  simply don't commit it.
 
