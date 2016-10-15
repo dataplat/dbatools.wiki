@@ -50,7 +50,6 @@ While you <em>can</em> commit straight to your master, the <a href="https://guid
 <a href="https://dbatools.io/wp-content/uploads/2016/10/5-createbranch1.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/5-createbranch1.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-933" /></a>
 
 To learn more about branching, click <a href="http://learngitbranching.js.org/">here</a>. We find branches extraordinarily useful when we're working on multiple issues. It's a way to isolate your changes and is a really cool thing all around.
-
 <br>&nbsp;
 <h4>Then Publish your branch to your repo</h4>
 Just click Publish. Some <a href="https://sethrobertson.github.io/GitBestPractices/">tutorials</a> say to do this last, but we prefer doing it earlier on, if only for disaster recovery.
