@@ -70,15 +70,17 @@ Try to limit your changes. If you include fixes for 6 different command in one p
 ## Do not change the manifest/module files
 The dbatools.psd1 and dbatools.psm1 files should not be modified as part of your pull request. These files are managed by the admins as part of the release process.
 
-We'll still try and break it. Because breaking your stuff is fun! We'll be nice about it though.
+**We'll still try and break it.** Because breaking your stuff is fun! We'll be nice about it though.
 
-Issues
-•	The name of the command(s) should be first in the description, where possible
-Logging a new issue
-•	Before logging a new issue, search for the cmdlet by name to see if someone else has already logged the same issue
-•	If the issue is more general, indicate as such by starting with "General" or "All commands" in the title of the issue
-•	We reserve the right to change the names of issues to help us stay organized! We like organizing things
-Contributing to an existing issue
+# Issues
+The name of the command(s) should be first in the description, where possible
+
+## Logging a new issue
+* Before logging a new issue, search for the cmdlet by name to see if someone else has already logged the same issue
+* If the issue is more general, indicate as such by starting with "General" or "All commands" in the title of the issue
+* We reserve the right to change the names of issues to help us stay organized! We like organizing things
+
+## Contributing to an existing issue
 
 If you would like to contribute to an existing issue, dive right in and make comments, engage with others already involved.
 
