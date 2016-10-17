@@ -1,9 +1,11 @@
 Here are a few things to keep in mind when programming for dbatools.
 
 <h4>Minimum requirements</h4>
-One source of pride for this project is that it works on most systems. We at least try to make it work on SQL Server 2000, though sometimes it's not possible. SQL Server 2005 and above usually works well. If you have to pick between Azure and SQL Server, please do choose Azure, and ensure your command informs the user that SQL Server 2000 is not supported.
+One source of pride for this project is that it works on most systems. We at least try to make it work on SQL Server 2000, though sometimes it's not possible. SQL Server 2005 and above usually works well. 
 
-Also, remember that this module is intended for migrations and hence older systems, so PowerShell v3 is the base that we'll be using to program. Some modern methods and cmdlets won't be available to you, but it's a really solid version that still supports a ton. 
+If you have to pick between Azure and SQL Server, please do choose Azure, and ensure your command informs the user that SQL Server 2000 is not supported.
+
+Also, remember that this module is intended for migrations and hence older systems, so **PowerShell v3** is the base that we'll be using to program. Some modern methods and cmdlets won't be available to you, but it's a really solid version that still supports a ton. 
 
 Often times, clusters have to be handled differently. Try to test your command against a cluster if you've got access. If not, we're working on things with Jenkins to help automate testing.
 
