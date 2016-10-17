@@ -1,6 +1,6 @@
 Here, we'll help you understand how to contribute to the project, and talk about fun stuff like styles and guidelines.
 
-So first, about contributing. We have a detailed [CONTRIBUTING.md](https://github.com/sqlcollaborative/dbatools/blob/development/CONTRIBUTING.md) that you should read. It will answer your questions. But if you're looking for a shortcut, here are the basics. 
+So first, about contributing. We have a detailed [CONTRIBUTING.md](https://github.com/sqlcollaborative/dbatools/blob/development/CONTRIBUTING.md) that you should read. It will answer your questions. But if you're tl;dr, here are the basics. 
 
 * We are **inclusive** and *want* you to contribute.
 * We can help you figure this stuff out
