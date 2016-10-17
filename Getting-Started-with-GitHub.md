@@ -6,3 +6,6 @@ If you have never worked with GitHub/Git it can be challenging to know where to 
 
 ## Actually doing it
 [Learning Git Branching](http://learngitbranching.js.org/) - Online lab of sorts for trying out and learning Git command line.
+
+## Creating your first pull request
+[We created a tutorial](https://github.com/sqlcollaborative/dbatools/wiki/Your-First-Pull-Request) to help you get started. We tried to keep it as brief and easy as possible.
