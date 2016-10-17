@@ -68,8 +68,6 @@ Is there something you always forget as a DBA like Trace Flags? Perhaps your com
 <h4>Use T-SQL only when appropriate</h4>
 This can't be emphasized enough; SMO takes care of all the SQL commands for you, so use SMO by default. That way, the module will be compatible with all the different versions of SQL Server.
 
-SMO can slow down on servers with thousands of databases, but we're optimistic we can get it to work quickly.
-
 Don't know which SMO object you need? Look up the T-SQL syntax first; that's what we do. We needed to change the password for a credential, saw that it's <a href="https://msdn.microsoft.com/en-us/library/ms187923.aspx">ALTER CREDENTIAL</a> in T-SQL and guessed that the issue could be resolved with <a href="https://msdn.microsoft.com/en-us/library/ms204501.aspx">$credential.alter()</a> and sure enough that was it.
 
 When is it appropriate to use T-SQL? When SMO can't be used. Like to find out supported features for a particular edition, in use right now by the database (stored in sys.dm_db_persisted_sku_features), if you need info from sys.key_encryptions or actually, if you want to detach a database but not modify the $databases collection.
