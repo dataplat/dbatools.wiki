@@ -32,7 +32,7 @@ The code structure is as follows:
 
 DynamicParams.ps1 stores all of the DynamicParameters. These are all of the functions that provide tab completion. Tab completion/dynamic parameters look like this:
 
-<img src="https://dbatools.io/wp-content/uploads/2016/05/dropdown.gif" alt="dropdown" width="816" height="328" class="aligncenter size-full wp-image-705" />
+<img src="https://dbatools.io/wp-content/uploads/2016/05/dropdown.gif" alt="dropdown"/>
 
 SharedFunctions.ps1 are functions that are shared between the commands like Copy-SqlDatabase, etc. 
 
