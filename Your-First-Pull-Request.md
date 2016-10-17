@@ -35,16 +35,16 @@ Now you have to download your fork so that you can begin to make changes. Go to 
 Remember that where ever you save the project, you will need to import the module from there (ex. <strong>Import-Module C:\GitHub\dbatools\dbatools.psd1</strong>). If you already have dbatools installed, consider uninstalling/deleting it so that you don't get confused.
 
 <h4>Change your base</h4>
-Now that the repo has been cloned, ensure you're starting from the proper branch. We recommend developing from the sqlcollaborative/development branch because that has the latest changes. The master branch only gets updated once a month. This will also be the branch that you submit your Pull Requests to.
+Now that the repo has been cloned, ensure you're starting from the proper branch. We recommend developing from the **sqlcollaborative/development** branch because that has the latest changes. The master branch only gets updated once a month. The development branch will also be the branch that you submit your Pull Requests to.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/4-changebase.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/4-changebase.png" alt="2" style="max-width=500px;max-height=600px;"  class="aligncenter size-medium wp-image-932" /></a>
 
 <h4>Next, make a branch</h4>
-While you <em>can</em> commit straight to your master, the <a href="https://guides.github.com/introduction/flow/">"proper way"</a> and create a branch first. Name your branch something useful like bugfix-agentjobs or feature-orphanedusers.
+While you <em>can</em> commit straight to your master, the <a href="https://guides.github.com/introduction/flow/">"proper way"</a> is to create a branch first. Name your branch something useful like bugfix-agentjobs or feature-orphanedusers.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/5-createbranch1.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/5-createbranch1.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-933" /></a>
 
-To learn more about branching, click <a href="http://learngitbranching.js.org/">here</a>. We find branches extraordinarily useful when we're working on multiple issues. It's a way to isolate your changes and is a really cool thing all around.
+To learn more about branching, click <a href="http://learngitbranching.js.org/">here</a>. We find branches extraordinarily useful when we're working on multiple issues. It's a way to isolate your changes.
 
 <h4>Then Publish your branch to your repo</h4>
 Just click Publish. Some <a href="https://sethrobertson.github.io/GitBestPractices/">tutorials</a> say to do this last, but we prefer doing it earlier on, if only for disaster recovery.
@@ -75,7 +75,7 @@ One of the best pieces of advice that we've read was "you always have enough tim
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 
-<h4>Create your pull request</h4>
+<h4>Create your Pull Request</h4>
 <a href="https://dbatools.io/wp-content/uploads/2016/07/fork7.png"><img src="https://dbatools.io/wp-content/uploads/2016/07/fork7.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-936" /></a>
 
 CONGRATS! We're so happy that you've decided to join us.
