@@ -27,7 +27,7 @@ Because you don't have write permissions to the repository, you'll have to fork 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/2-fork.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/2-fork.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-931" /></a>
 
 <h4>Clone your fork to GitHub Desktop</h4>
-Now you have to download your fork so that you can begin to make changes. Click <strong>Clone or Download</strong> then <strong>Open in Desktop</strong>.
+Now you have to download your fork so that you can begin to make changes. Go to your repo, click on the dbatools fork, then click <strong>Clone or Download</strong> then <strong>Open in Desktop</strong>.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/3-open-in-desktop.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/3-open-in-desktop.png" alt="2" style="max-width=500px;max-height=600px;"  class="aligncenter size-medium wp-image-932" /></a>
 
