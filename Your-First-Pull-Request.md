@@ -75,10 +75,20 @@ One of the best pieces of advice that we've read was "you always have enough tim
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/7-commit.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-934" /></a>
 
-<h4>Create your Pull Request</h4>
-<a href="https://dbatools.io/wp-content/uploads/2016/07/fork7.png"><img src="https://dbatools.io/wp-content/uploads/2016/07/fork7.png" alt="2" style="max-width=500px;max-height=600px;" class="aligncenter size-medium wp-image-936" /></a>
+<h4>Sync Up</h4>
+<a href="https://dbatools.io/wp-content/uploads/2016/10/8-sync.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/8-sync.png"/></a>
 
-CONGRATS! We're so happy that you've decided to join us.
+Hit that Sync button so that you have the latest changes, and GitHub has your latest changes.
+
+<h4>Create your Pull Request</h4>
+<a href="https://dbatools.io/wp-content/uploads/2016/10/9-pullrequest.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/9-pullrequest.png" /></a>
+
+Create your Pull Request, ensuring that you are requesting to pull into **sqlcollaborative/dbatools/development**.
+
+<h4>Congrats!</h4>
+We're so happy that you've decided to join us!
+
+![](https://dbatools.io/wp-content/uploads/2016/10/10-success.png)
 
 From here, there are a few additional steps
 
