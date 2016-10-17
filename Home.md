@@ -9,4 +9,4 @@ So first, about contributing. We have a detailed [CONTRIBUTING.md](https://githu
 * This ensures the new command aligns with the spirit of the toolset
 * Some commands may be more appropriate for [Microsoft's official SQL Server module](https://sqlps.io/vote)
 * We encourage you to participate in the design of Microsoft's official module as well!
-* Ready to get started with your first Pull Request? Check out [our tutorial](https://github.com/sqlcollaborative/dbatools/wiki/Your-First-Pull-Request)
+* Ready to get started with your first Pull Request? Check out [our tutorial](https://github.com/sqlcollaborative/dbatools/wiki/Your-First-Pull-Request).
