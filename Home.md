@@ -1,5 +1,6 @@
 Here, we'll help you understand how to contribute to the project, and talk about fun stuff like styles and guidelines.
 
+## Contributing
 So first, about contributing. We have a detailed [CONTRIBUTING.md](https://github.com/sqlcollaborative/dbatools/blob/development/CONTRIBUTING.md) that you should read. It will answer your questions. But if you're tl;dr, here are the basics. 
 
 * We are **inclusive** and *want* you to contribute.
@@ -10,3 +11,11 @@ So first, about contributing. We have a detailed [CONTRIBUTING.md](https://githu
 * Some commands may be more appropriate for [Microsoft's official SQL Server module](https://sqlps.io/vote)
 * We encourage you to participate in the design of Microsoft's official module as well!
 * Ready to get started with your first Pull Request? Check out [our tutorial](https://github.com/sqlcollaborative/dbatools/wiki/Your-First-Pull-Request).
+
+## Style Guide
+We have a [Style Guide](https://github.com/sqlcollaborative/dbatools/wiki/Style-Guide) that you must read. It will answer your questions. Here are the basics. 
+
+* [Start with a template](https://github.com/sqlcollaborative/dbatools-templates) 
+* There are a ton of internal commands that are used within the module. Checked out SharedFunctions.ps1
+* Use Dynamic Parameters where possible
+* Try to support SQL Server 2000-Azure. If you have to choose between SQL Server 2000 and Azure, go with Azure and ensure that you inform your users that your command does not support SQL Server 2000
