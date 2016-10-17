@@ -8,7 +8,7 @@ Here are 8 basic steps to submitting a pull request, which is essentially asking
 <li>Publish your branch</li>
 <li>Code up a storm</li>
 <li>Commit your code to your local repository</li>
-<li>Create a pull request first to your local repo if you created a branch, then ultimately, to our **development branch**.</li>
+<li>Create a pull request first to your local repo if you created a branch, then ultimately, to our development branch.</li>
 </ol>
 
 <h4>Login</h4>
