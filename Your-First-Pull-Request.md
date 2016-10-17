@@ -29,7 +29,7 @@ Because you don't have write permissions to the repository, you'll have to fork 
 <h4>Clone your fork to GitHub Desktop</h4>
 Now you have to download your fork so that you can begin to make changes. Go to your repo, click on the dbatools fork, then click <strong>Clone or Download</strong> then <strong>Open in Desktop</strong>.
 
-<a href="https://dbatools.io/wp-content/uploads/2016/10/3-open-in-desktop.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/3-open-in-desktop.png" alt="2" style="max-width=500px;max-height=600px;"  class="aligncenter size-medium wp-image-932" /></a>
+<a href="https://dbatools.io/wp-content/uploads/2016/10/3.1-open-in-desktop.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/3.1-open-in-desktop.png" alt="2" style="max-width=500px;max-height=600px;"  class="aligncenter size-medium wp-image-932" /></a>
 
 <h4>Choose the directory where your project will be cloned</h4>
 Remember that where ever you save the project, you will need to import the module from there (ex. <strong>Import-Module C:\GitHub\dbatools\dbatools.psd1</strong>). If you already have dbatools installed, consider uninstalling/deleting it so that you don't get confused.
