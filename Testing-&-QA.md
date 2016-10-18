@@ -55,18 +55,18 @@ Did you start with one of our templates? Great! Did you leave stuff in there whi
 Please ensure all parameters are documented and that any parameters that don't exist, don't exist in the Help, either.
 
 ### Examples
-We'd prefer you to include some examples, which helps with the discoverability. We will also begin our testing with these examples and make sure they work as advertised, because this is likely to be what a real user will do first once they've read your help.
+Please include at least three examples. We will begin our testing with these examples to make sure they work as advertised, because this is likely to be what a real user will do first once they've read your help.
 
 ### We will try and break your command
 Once the obvious stuff is out of the way, we will try to imagine ingenious ways in which we can break the command, much like a user will do, even though they're just trying to use it! This can include things like random typos, trying to stop the command part way through, feeding multiple servers manually through the command line or pipeline, piping things into and out of the command into others. Using known broken servers or older versions of SQL Server, different editions, offline/read only databases.
 
 ### We will scrutinize the output
-Did you tell us in the help the output will look a certain way, under certain conditions or with a particular switch? We'll hold you to that. Is your output something a user might expect to pipe into another command? We'll try that too. Can it be formatted using the usual options available, such as Format-Table? Are your column headings consistent?
+Does your Help say that the output will look a certain way, under certain conditions or with a particular switch? We'll ensure this is true. Is your output something a user might expect to pipe into another command? We'll try that too. Can it be formatted using the usual options available, such as Format-Table? Are your column headings consistent?
 
-Multiple people may test or review your command. We all have different levels of experience, sometimes it just might not be possible to test something to the degree it requires. Once the typical stuff is done, we might pass the torch onto someone else to do more testing.
+Multiple people may test or review your command. We all have different levels of experience, sometimes it just might not be possible to test something to the degree it requires. Once the typical stuff is done, we might pass the torch onto additional team members to perform more testing.
 
 ### Bug fixes and minor changes
-Only the changes will be reviewed. We're not going to waste time reading every line again, we'll only look at the changes you've made, making inline comments as required as part of a GitHub review.
+We'll only look at the changes you've made, making inline comments as required as part of a GitHub review.
 
 Try to limit your changes. If you include fixes for 6 different commands in one pull request, that's going to take longer to work through, test and ultimately merge. In the interests of keeping things flowing quickly, only modify files which are needed to fix or change what is needed in that branch.
 
