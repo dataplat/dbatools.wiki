@@ -16,6 +16,7 @@ So first, about contributing. We have a detailed [CONTRIBUTING.md](https://githu
 We have a [Style Guide](https://github.com/sqlcollaborative/dbatools/wiki/Style-Guide) that you must read. It will answer your questions. Here are the basics. 
 
 * [Start with a template](https://github.com/sqlcollaborative/dbatools-templates) 
+* Ensure your command works remotely and locally
 * There are a number of internal commands that are used within the module. Checked out the "internal" folder
 * Use Dynamic Parameters where possible
-* Try to support SQL Server 2000-Azure. If you have to choose between SQL Server 2000 and Azure, go with Azure and ensure that you inform your users that your command does not support SQL Server 2000
+* Try to support SQL Server 2000-Azure. If you have to choose between SQL Server 2000 and Azure, go with Azure and ensure that you inform your users that your command does not support SQL Server 2000.
