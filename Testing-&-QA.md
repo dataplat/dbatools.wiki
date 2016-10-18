@@ -39,10 +39,12 @@ We try to support SQL Server 2000 through to 2016, clustering, database mirrorin
 
 We are also expanding the toolset to support Availability Groups and will be introducing more automation to the testing we perform, leaving time for real work.
 
+All commands must work both locally and remotely.
+
 ### New commands
 If your [request to add a new command has been approved](https://github.com/sqlcollaborative/dbatools/blob/development/CONTRIBUTING.md), we will review the submitted code to look for obvious things such as typos, mad stuff we might need to do extra testing for, code we don't necessarily understand and might want to talk to you about, so we can learn. Inline comments will be made to point these things out, which will be part of the overall review.
 
-We'll also check to ensure your code works remotely and locally. We also like to create super efficient, beautiful code and will give you tips if your code isn't as efficient or as beautiful as it could be.
+It bears repeating that your command must work remotely and locally. We also like to create super efficient, beautiful code and will give you tips if your code isn't as efficient or as beautiful as it could be. Two really cool examples of efficient PowerShell are "[PowerShell v3 – Creating Objects With [pscustomobject] – it’s fast!](https://www.jonathanmedd.net/2011/09/powershell-v3-creating-objects-with-pscustomobject-its-fast.html)" and "[Coding for Speed](https://foxdeploy.com/2016/03/23/coding-for-speed/)"
 
 ### Template content
 Did you start with one of our templates? Great! Did you leave stuff in there which doesn't belong? Not so great! We'll ask you to remove the unneeded parts.
