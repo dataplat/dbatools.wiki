@@ -39,12 +39,18 @@ We try to support SQL Server 2000 through to 2016, clustering, database mirrorin
 
 We are also expanding the toolset to support Availability Groups and will be introducing more automation to the testing we perform, leaving time for real work.
 
-- All examples work as expected
+- Working/useful help content, including link to command on dbatools web site
+- All examples work as advertised
+- Does not contain template content
+- Does not contain excessive/unnecessary amounts of comments
 - Works remotely
 - Works locally
 - Works on lower versions or throws error specifying version not supported
 - Works with named instances
 - Works with clustered instances
+- Handles offline/read only databases
+- Supports multiple servers (at the command line or piped from Get-SqlRegisteredServerName)
+- No un-handled errors which stop the command working with multiple servers
 
 ### New commands
 If your [request to add a new command has been approved](https://github.com/sqlcollaborative/dbatools/blob/development/CONTRIBUTING.md), we will review the submitted code to look for obvious things such as typos, mad stuff we might need to do extra testing for, code we don't necessarily understand and might want to talk to you about, so we can learn. Inline comments will be made to point these things out, which will be part of the overall review.
