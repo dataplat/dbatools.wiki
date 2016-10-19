@@ -85,6 +85,8 @@ Hit that Sync button so that you have the latest changes, and GitHub has your la
 
 Create your Pull Request, ensuring that you are requesting to pull into **sqlcollaborative/dbatools/development**.
 
+If your code fixes an issue, please include the issue # in your PR (like "Updated SQL query in Copy-SqlDatabase. **Fixes #311**")
+
 <h4>Congrats!</h4>
 We're so happy that you've decided to join us!
 
