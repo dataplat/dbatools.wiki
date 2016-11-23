@@ -79,7 +79,7 @@ Invoke-ScriptAnalyzer -Path PATHTOFUNCTION
 If you want to run all of the tests that will run when you push your commit you can run the code below (GIT:\ is the root of your GitHub folder I create a PSDrive for it)
 
 ~~~~
-Invoke-Pester -Path Git:\dbatools\functions\Remove-SqlDatabaseSafely.ps1
+Invoke-Pester GIT:\dbatools\tests
 ~~~~
 
 ## Questions and Feedback
