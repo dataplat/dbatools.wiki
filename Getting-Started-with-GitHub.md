@@ -15,4 +15,4 @@ If you have never worked with GitHub/Git it can be challenging to know where to 
 
 ## Appveyor and Pester
 
-We use Appveyor and Pester (details here)[AppVeyor-and-Pester.md]
+We use Appveyor and Pester (details here)[AppVeyor-and-Pester]

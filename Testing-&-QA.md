@@ -15,7 +15,7 @@ We encourage you to test your own code as much as you can. This leaves time for 
 
 You can leave a comment in your PR for tests for us to run, and their expected outcome. This is optional but helps hasten the review process. [Here is an awesome example](https://github.com/sqlcollaborative/dbatools/pull/254#issuecomment-253355070) of this.
 
-We would like you to add Pester tests which will integrate with our [build process](AppVeyor-and-Pester.md)
+We would like you to add Pester tests which will integrate with our [build process](AppVeyor-and-Pester)
 
 ### "What should my lab look like?"
 In order to ensure we have a diverse collection of environments, we do not want to give detailed suggestions on how to configure your lab. Build it how you'd build it at work. Or for school. Or for play time. Our labs tend to include one or more of the following:
