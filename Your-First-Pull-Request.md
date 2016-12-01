@@ -92,11 +92,12 @@ We're so happy that you've decided to join us!
 
 ![](https://dbatools.io/wp-content/uploads/2016/10/10-success.png)
 
-From here, there are a few additional steps
+<h4>From here, there are a few additional steps</h4>
 
 * A code review is performed by Chrissy LeMaire or another member of the code review team
 * QA is performed by Daniel Alexander or another member of the QA team
 * Your Pull Request will be approved after all required changes are performed
-* Your additions will be merged with master during the monthly release cycle!
+* As for changes, subsequent commits to your branch that you perform at our request will automatically update the Pull Request in the repository
+* Your additions will be merged with master during the next release
 
 Thank you for helping to enhance the SQL Server DBA community!
