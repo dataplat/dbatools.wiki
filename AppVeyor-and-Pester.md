@@ -18,6 +18,8 @@ The [InModule.Help.Tests.ps1](https://github.com/sqlcollaborative/dbatools/blob/
 
 ### Function specific Tests
 
+We want all commands in dbatools to use the Microsoft recommended best practices and we use PSScriptAnalyzer to scan for coding best practices.
+
 Each function should have its own tests This test file should be named $FunctionName.Tests.ps1 and should be based on the [dbatools/tests/Script Analyser Template Tests file.ps1](https://github.com/sqlcollaborative/dbatools/blob/Additional-Pester-Tests-for-Script-Analyser/tests/Script%20Analyser%20Template%20Tests%20file.ps1) and named COMMANDNAME.Tests.ps1 with a capital T.
 
 The code is shown below
