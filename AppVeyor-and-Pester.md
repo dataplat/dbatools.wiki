@@ -158,8 +158,9 @@ https://books.google.co.uk/books?id=78w1953mptUC&pg=PA338&lpg=PA338&dq=powershel
 
 Once you have fixed the code in the command 
 
+~~~~
 Run Invoke-ScriptAnalyser .\functions\COMMANDNAME.ps1 
-
+~~~~
 from the root of the repo. If you get no output or only the ignored rule PSAvoidUsingPlainTextForPassword
 
 ## Questions and Feedback
