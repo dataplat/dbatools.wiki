@@ -1,16 +1,16 @@
-## Appveyor and Pester
+## AppVeyor and Pester
 
-We have recently added Appveyor integration to dbatools. 
+We have recently added AppVeyor integration to dbatools. 
 
-When a commit has been pushed to any branch the build agent will use the [appveyor.yml](https://github.com/sqlcollaborative/dbatools/blob/development/appveyor.yml) file to create an environment and then run the [appveyor.pester.ps1](https://github.com/sqlcollaborative/dbatools/blob/development/Tests/appveyor.pester.ps1) file and set the build number.
+When a commit has been pushed to any branch, the build agent will use the [appveyor.yml](https://github.com/sqlcollaborative/dbatools/blob/development/appveyor.yml) file to create an environment and then run the [appveyor.pester.ps1](https://github.com/sqlcollaborative/dbatools/blob/development/Tests/appveyor.pester.ps1) file and set the build number.
 
 ## Tests
 
-The tests folder also holds a number of default tests and you should add a test for each function that is added
+The tests folder also holds a number of default tests and you should add a test for each function that is added.
 
 ### dbatools.Tests
 
-The [dbatools.Tests.ps1](https://github.com/sqlcollaborative/dbatools/blob/development/tests/dbatools.Tests.ps1) file holds the Pester test that checks the module manifest file
+The [dbatools.Tests.ps1](https://github.com/sqlcollaborative/dbatools/blob/development/tests/dbatools.Tests.ps1) file holds the Pester test that checks the module manifest file.
 
 ### InModule.Help.Tests
 
@@ -20,7 +20,7 @@ The [InModule.Help.Tests.ps1](https://github.com/sqlcollaborative/dbatools/blob/
 
 Each function should have its own tests (At November 23rd 2016 most will not but we will gradually be adding them) This test file should be named $FunctionName.Tests.ps1 with a capital T.
 
-The file should have the script analyser Pester tests at the top as shown below. It should be named FUNCTIONNAME.Tests.ps1 with a capital T
+The file should have the script analyser Pester tests at the top as shown below. It should be named FUNCTIONNAME.Tests.ps1 with a capital T.
 
 
 ~~~~
@@ -66,7 +66,7 @@ $Name = $sut.Split('.')[0]
     }
 ~~~~
 
-This will run all of the Script Analyser Rules except for the ones in the -notin clause. In htis example I have excluded the test for plain text passwords as we use an [object] type for SQLCredential which will fail the test. Any additions to this clause should be discussed int eh slack channel with an administrator prior to committing to the repo The second describe block should include some functional tests for the function. It is possible to Mock the Connect-sqlserver function to test for the results. (When Rob fins the code he used he will add it here)
+This will run all of the Script Analyser Rules except for the ones in the -notin clause. In this example I have excluded the test for plain text passwords as we use an [object] type for SQLCredential which will fail the test. Any additions to this clause should be discussed in the Slack channel with an administrator prior to committing to the repo. The second describe block should include some functional tests for the function. It is possible to mock the Connect-SqlServer function to test for the results. (When Rob fins the code he used he will add it here).
 
 ### Testing your functions before committing
 
@@ -76,7 +76,7 @@ You will want to test your functions to make sure that they will pass the tests.
 Invoke-ScriptAnalyzer -Path PATHTOFUNCTION
 ~~~~
 
-If you want to run all of the tests that will run when you push your commit you can run the code below (GIT:\ is the root of your GitHub folder I create a PSDrive for it)
+If you want to run all of the tests that will run when you push your commit you can run the code below (GIT:\ is the root of your GitHub folder, I create a PSDrive for it)
 
 ~~~~
 Invoke-Pester GIT:\dbatools\tests
@@ -86,4 +86,4 @@ Invoke-Pester GIT:\dbatools\tests
 
 We are all learning about this as we go along and we welcome any input or improvements that you can add to this process. 
 
-Please come and talk about it with us in the [SQL Community Slack](https://sqlps.io/slack) #dbatools and we will answer any questions you have (if we knwo the answer!! - If not we will find out together :-) )
+Please come and talk about it with us in the [SQL Community Slack](https://sqlps.io/slack) #dbatools and we will answer any questions you have (if we know the answer!! - If not we will find out together :-) )
