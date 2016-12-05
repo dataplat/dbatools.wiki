@@ -18,10 +18,9 @@ The [InModule.Help.Tests.ps1](https://github.com/sqlcollaborative/dbatools/blob/
 
 ### Function specific Tests
 
-Each function should have its own tests (At November 23rd 2016 most will not but we will gradually be adding them) This test file should be named $FunctionName.Tests.ps1 with a capital T.
+Each function should have its own tests This test file should be named $FunctionName.Tests.ps1 and should be based on the [dbatools/tests/Script Analyser Template Tests file.ps1](https://github.com/sqlcollaborative/dbatools/blob/Additional-Pester-Tests-for-Script-Analyser/tests/Script%20Analyser%20Template%20Tests%20file.ps1) and named COMMANDNAME.Tests.ps1 with a capital T.
 
-The file should have the script analyser Pester tests at the top as shown below. It should be named FUNCTIONNAME.Tests.ps1 with a capital T.
-
+The code is shown below
 
 ~~~~
 
@@ -81,6 +80,87 @@ If you want to run all of the tests that will run when you push your commit you 
 ~~~~
 Invoke-Pester GIT:\dbatools\tests
 ~~~~
+
+### Fixing the code
+
+The output from Invoke-ScriptAnalyser is quite obvious
+                           
+RuleName                            Severity     FileName   Line  Message                                                     
+--------                            --------     --------   ----  -------  
+
+Here are a number of the usual fixes
+
+
+PSPossibleIncorrectComparisonWithNull  
+
+Swap $somethign -eq null to $null -eq $something
+
+This is why https://www.spcaf.com/blog/powershell-null-comparison/
+
+PSUseDeclaredVarsMoreThanAssigments
+
+Remove the Variable if it isnt used
+
+PSShouldProcess calls ShouldProcess/ShouldContinue but does not have the ShouldProcess attribute. 
+
+add (if there are no parameters in an internal function then you need the param() as well
+[CmdletBinding(SupportsShouldProcess = $true)]
+param()
+
+PSUseApprovedVerbs
+
+either use a verb from the approved verb list Use Get-Verb for the list or add the rule to the ignore list (check with an admin that this is ok in the slack channel) line 33 in the template
+$Rules = (Get-ScriptAnalyzerRule).Where{$_.RuleName -notin ('PSAvoidUsingPlainTextForPassword') }
+
+PSUseSingularNouns 
+
+either singularise (is that a word?) the noun or get approval from an admin and add to the ignore rule list 
+
+PSAvoidUsingPlainTextForPassword
+
+Ignore this rule it is already ignored at present
+
+PSAvoidUsingWriteHost 
+
+Change Write-Host to Write-Output
+
+PSUseOutputTypeCorrectly 
+
+Add [OutputType([OUTPUTTYPE])] 
+
+PSAvoidUsingCmdletAliases 
+
+Use the full name for the command
+
+PSAvoidUsingEmptyCatchBlock 
+
+Put a meanigful message in the catch block
+
+PSUseBOMForUnicodeEncodedFile 
+
+This one is fun - Open in Notepad ++ change the encoding to Encode in ITF-8-BOM and save
+
+PSUseShouldProcessForStateChangingFunctions  
+
+Add [CmdletBinding(SupportsShouldProcess = $true)] 
+
+and for state changing operations add 
+
+If ($Pscmdlet.ShouldProcess(TARGET, "Operation"))
+{
+
+StateChanging command
+
+}
+Lee Holmes shows why and how
+https://books.google.co.uk/books?id=78w1953mptUC&pg=PA338&lpg=PA338&dq=powershell+$Pscmdlet.ShouldProcess&source=bl&ots=z0wsqKX3ZE&sig=uQUCSa4EjCvAZ-5WRhBF50VSC3c&hl=en&sa=X&ved=0ahUKEwj--_fJhd3QAhVpIMAKHa9sCiQ4ChDoAQgrMAM#v=onepage&q=powershell%20%24Pscmdlet.ShouldProcess&f=false
+ 
+
+Once you have fixed the code in the command 
+
+Run Invoke-ScriptAnalyser .\functions\COMMANDNAME.ps1 
+
+from the root of the repo. If you get no output or only the ignored rule PSAvoidUsingPlainTextForPassword
 
 ## Questions and Feedback
 
