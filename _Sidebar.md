@@ -4,6 +4,7 @@
 * [[Standardization]]
 * [[Getting Started with GitHub]]
 * [[Removing a file from your PR]] 
+
 **Quality Control**
 * [[Testing & QA]]
 
