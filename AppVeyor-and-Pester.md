@@ -24,7 +24,7 @@ Each function should have its own tests This test file should be named $Function
 
 The code is shown below
 
-~~~~
+```powershell
 
 #Thank you Warren http://ramblingcookiemonster.github.io/Testing-DSC-with-Pester-and-AppVeyor/
 
@@ -37,8 +37,6 @@ if($env:APPVEYOR_REPO_BRANCH -and $env:APPVEYOR_REPO_BRANCH -notlike "master")
 {
     $Verbose.add("Verbose",$True)
 }
-
-
 
 $sut = (Split-Path -Leaf $MyInvocation.MyCommand.Path).Replace('.Tests.', '.')
 Import-Module $PSScriptRoot\..\functions\$sut -Force
@@ -65,7 +63,7 @@ $Name = $sut.Split('.')[0]
               }
 		}
     }
-~~~~
+```
 
 This will run all of the Script Analyser Rules except for the ones in the -notin clause. In this example I have excluded the test for plain text passwords as we use an [object] type for SQLCredential which will fail the test. Any additions to this clause should be discussed in the Slack channel with an administrator prior to committing to the repo. The second describe block should include some functional tests for the function. It is possible to mock the Connect-SqlServer function to test for the results. (When Rob fins the code he used he will add it here).
 
@@ -73,15 +71,15 @@ This will run all of the Script Analyser Rules except for the ones in the -notin
 
 You will want to test your functions to make sure that they will pass the tests. You can do this whilst you are writing your code by testing against the Script Analyser rules with
 
-~~~~
+```powershell
 Invoke-ScriptAnalyzer -Path PATHTOFUNCTION
-~~~~
+```
 
 If you want to run all of the tests that will run when you push your commit you can run the code below (GIT:\ is the root of your GitHub folder, I create a PSDrive for it)
 
-~~~~
+```powershell
 Invoke-Pester GIT:\dbatools\tests
-~~~~
+```
 
 ### Fixing the code
 
@@ -154,15 +152,15 @@ If ($Pscmdlet.ShouldProcess(TARGET, "Operation"))
 StateChanging command
 
 }
-Lee Holmes shows why and how
-https://books.google.co.uk/books?id=78w1953mptUC&pg=PA338&lpg=PA338&dq=powershell+$Pscmdlet.ShouldProcess&source=bl&ots=z0wsqKX3ZE&sig=uQUCSa4EjCvAZ-5WRhBF50VSC3c&hl=en&sa=X&ved=0ahUKEwj--_fJhd3QAhVpIMAKHa9sCiQ4ChDoAQgrMAM#v=onepage&q=powershell%20%24Pscmdlet.ShouldProcess&f=false
- 
 
+[Lee Holmes shows why and how](https://books.google.co.uk/books?id=78w1953mptUC&pg=PA338&lpg=PA338&dq=powershell+$Pscmdlet.ShouldProcess&source=bl&ots=z0wsqKX3ZE&sig=uQUCSa4EjCvAZ-5WRhBF50VSC3c&hl=en&sa=X&ved=0ahUKEwj--_fJhd3QAhVpIMAKHa9sCiQ4ChDoAQgrMAM#v=onepage&q=powershell%20%24Pscmdlet.ShouldProcess&f=false).
+ 
 Once you have fixed the code in the command 
 
-~~~~
+```powershell
 Run Invoke-ScriptAnalyser .\functions\COMMANDNAME.ps1 
-~~~~
+```
+
 from the root of the repo. If you get no output or only the ignored rule PSAvoidUsingPlainTextForPassword
 
 ## Questions and Feedback
