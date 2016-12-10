@@ -1,8 +1,8 @@
 **Start Here**
+* [[Getting Started with GitHub]]
 * [[Your First Pull Request]]
 * [[Style Guide]]
 * [[Standardization]]
-* [[Getting Started with GitHub]]
 * [[Removing a file from your PR]] 
 
 **Quality Control**
