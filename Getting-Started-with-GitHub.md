@@ -2,6 +2,7 @@ If you have never worked with GitHub/Git it can be challenging to know where to 
 
 ## Understanding the process/tools
 [How to Github: Fork, Branch, Track, Squash and Pull Request](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
+
 [Contributing to Projects with GitHub Desktop](https://help.github.com/desktop/guides/contributing/)
 
 ## Actually doing it
