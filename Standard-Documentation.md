@@ -1,4 +1,10 @@
-To get the context of a command/find where it's used, you can use **Get-Command -Module dbatools -ParameterName AllDatabases** Then to get its current Help, you can use **Get-Help -Name Copy-SqlDatabase -Parameter AllDatabases**.
+To get the context of a command/find where it's used, you can use 
+
+**Get-Command -Module dbatools -ParameterName AllDatabases** 
+
+Then to get its current Help, you can use 
+
+**Get-Help -Name Copy-SqlDatabase -Parameter AllDatabases**
 
 If a term is too vague, just contact me for direction.
 
