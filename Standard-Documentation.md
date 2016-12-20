@@ -6,6 +6,8 @@ Then to get its current Help, you can use
 
 **Get-Help -Name Copy-SqlDatabase -Parameter AllDatabases**
 
+**Get-Command -ParameterName AllDatabases**
+
 If a term is too vague, just contact me for direction.
 
 *  AccessToken
