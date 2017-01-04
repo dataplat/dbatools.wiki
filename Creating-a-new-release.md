@@ -11,9 +11,8 @@ Here's my process for creating a new release, which generally takes 4-8 hours.
 * Determine what significant bug fixes have been made. What constitutes significant? Check out our [last](https://github.com/sqlcollaborative/dbatools/releases/tag/v0.8.692) [few](https://github.com/sqlcollaborative/dbatools/releases/tag/v0.8.65) [releases](https://github.com/sqlcollaborative/dbatools/releases/tag/v0.8.61) to see
 * Check out [dbatools.psd1](https://github.com/sqlcollaborative/dbatools/blob/master/dbatools.psd1#L68) in the development branch. See what's been added to [FunctionsToExport](https://github.com/sqlcollaborative/dbatools/blob/master/dbatools.psd1#L68) since the last release. Note that not all commands listed in FunctionsToExport will have made it to the dev branch, yet. No big deal
 
-### Doing the work
+### Staging the WordPress Pages
 
-* Switch to the dev branch within the local repo
 * Check the [drafts on dbatools.io]([https://dbatools.io/wp-admin/edit.php?post_status=draft&post_type=page]) to make sure no drafts for the **page** already exist
 * Create a bunch of draft **pages** for all the new commands, using a previous command's raw code
 
@@ -54,16 +53,17 @@ This command was created by Klaas Vandenberghe. You can find Klaas on [Twitter](
 
 ### Creating the command's page
 
+* Switch to the dev branch within the local repo
 * The help page intro is generally a combination of the command's SYNOPSIS, DESCRIPTION and anything else important.
 * Paste a few, if not all, EXAMPLES and reorder them to be like "To do this" or "To do that", unlike Help pages which discuss the action after the fact
 * Run all examples to ensure the command works as prescribed or should work (sometimes I add some stylings of things look like they're missing)
-* I then make a useful screenshot. Usually with 2-4 examples, depending. I use Snagit 13 and just paste my clipboard into the WordPress editor, thanks to a plugin I bought
+* Make a useful screenshot. Usually with 2-4 examples, depending. I use Snagit 13 and just paste my clipboard into the WordPress editor, thanks to a plugin I bought
 * The screenshot usually happens after I got the command to work exactly as I'd like so there's a whole lot of opening/closing Powershell/rerunning commands
 * I prefer screenshots from Windows 10 vanilla theme but beggars won't be choosers
 
 ### Note
 
-You'll notice that on a day of release, I'll generally commit like 20 changes. These are improvements in documentation/grammar or simple bug fixes. Most bug fixes should be simple because this should have gone through the whole testing process prior.
+You'll notice that on a day of release, I'll generally commit like 20 changes. These are improvements in documentation/grammar or simple bug fixes. Most bug fixes should be simple because this should have gone through the whole testing process prior, so really, it tends to be doc wording or the changing of output column names.
 
 ### Making the blog post
 
@@ -92,7 +92,7 @@ Let me know ahead of time and I'll give you the API key or let me know when the 
 
 ### Editing [dbatools.io/commands](https://dbatools.io/commands]
 
-Then I take each of the new commands and add them to the commands page. I try to make it all line up, but I don't get super obsessed (only slightly)
+Then I take each of the new commands and add them to the commands page. I try to make it all line up, but I don't get super obsessed (only slightly obsessed).
 
 
 
