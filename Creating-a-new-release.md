@@ -13,8 +13,8 @@ Here's my process for creating a new release, which generally takes 4-8 hours.
 
 ### Doing the work
 
-* Switch to the dev branch in my repo
-* Check the [drafts on dbatools.io]([https://dbatools.io/wp-admin/edit.php?post_status=draft&post_type=page]) to make sure I haven't created a draft **page** already for the page I post
+* Switch to the dev branch within the local repo
+* Check the [drafts on dbatools.io]([https://dbatools.io/wp-admin/edit.php?post_status=draft&post_type=page]) to make sure no drafts for the **page** already exist
 * Create a bunch of draft **pages** for all the new commands, using a previous command's raw code
 
 ```
@@ -84,6 +84,15 @@ Once master is settled and beautiful and I'm confident with the new PR in master
 * Release title is something from Rick and Morty. If you aren't familiar or would like to name it, ask me or ck.
 * No need to attach any binaries -- GitHub does what we need
 * Save draft and ask me to check it out or Publish if I'm not around for too long
+
+### Publishing to [PowerShell Gallery](https://dbatools.io/gallery]
+
+Let me know ahead of time and I'll give you the API key or let me know when the release is ready and I'll do it then.
+
+
+### Editing [dbatools.io/commands](https://dbatools.io/commands]
+
+Then I take each of the new commands and add them to the commands page. I try to make it all line up, but I don't get super obsessed (only slightly)
 
 
 
