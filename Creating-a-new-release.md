@@ -51,7 +51,7 @@ This command was created by Klaas Vandenberghe. You can find Klaas on [Twitter](
 * All Help Pages are named after their command, nothing more, nothing less. In the case for the command above, the post's title would be Get-DbaRoleMember
 * Page attributes must be edited to ensure the page shows up where it's expected and looks like it's expected
 
-![](https://cloud.githubusercontent.com/assets/8278033/21642734/a3feb6c6-d284-11e6-9d4f-e13f7bed6681.png)
+![](https://cloud.githubusercontent.com/assets/8278033/21642791/01515e5a-d285-11e6-887f-00491dd56715.png)
 
 
 ### Creating the command's page
@@ -77,6 +77,10 @@ I check the number of contributors, count up the commands, and pass on any other
 I keep the descriptions of each of the commands pretty short because I'm already exhausted. I then double-check that all of the links work because the newsletter goes out to like 130 people.
 
 I'd be happy and relieved any other member of the team to send out the blog post, but please pass it by me first for editing.
+
+Oh, and it needs the proper Featured Image. The proper featured image is **dbatools-for-post.png** in the media library, next to the pic of beer and Dan. It was uploaded around July 28th.
+
+![](https://cloud.githubusercontent.com/assets/8278033/21642848/604647b8-d285-11e6-9a67-53bacb81fdc4.png)
 
 ### Creating the release
 Once master is settled and beautiful and I'm confident with the new PR in master, I'll create the actual release.
