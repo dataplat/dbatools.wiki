@@ -49,6 +49,9 @@ This command was created by Klaas Vandenberghe. You can find Klaas on [Twitter](
 
 * Note, this is a WordPress **Page and not a Post**. Posts are blog posts, and pages are our help pages
 * All Help Pages are named after their command, nothing more, nothing less. In the case for the command above, the post's title would be Get-DbaRoleMember
+* Page attributes must be edited to ensure the page shows up where it's expected and looks like it's expected
+
+![](https://cloud.githubusercontent.com/assets/8278033/21642734/a3feb6c6-d284-11e6-9d4f-e13f7bed6681.png)
 
 
 ### Creating the command's page
