@@ -34,7 +34,7 @@ And here is what everybody will have to do to max out the fun (and profit):
    - triage issues and PRs with milestones
    - merge ASAP when there is no "needs testing" and "code review complete"
 - fixers/contributors:
-   - tackle any unassigned issue tagged as "bug" or "enhancement" 
+   - tackle any unassigned issue tagged as "bug" or "enhancement" ([here](https://waffle.io/sqlcollaborative/dbatools?label=bug&assigned=unassigned))
    - hop in and when an issue is targeted, either auto-assign it to you or comment in it to let others know you're working on it
 
 Every "view" explained above can be quickly visualized in the waffle board, optionally requiring to use the filters at the top right corner. Please note that shifting cards between columns will effectively "toggle" matching labels, so be nice to triagers ;-)
