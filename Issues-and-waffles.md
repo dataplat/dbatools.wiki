@@ -23,7 +23,7 @@ Here are the rules:
 
 And here is what everybody will have to do to max out the fun (and profit):
 - developers:
-   - check on [trello](https://trello.com/b/atkqo18g/dbatools-io) for new "approved" commands
+   - check on [waffle](https://waffle.io/sqlcollaborative/dbatools) for new "approved" commands with the "Ready" Flag.
    - start a topic branch on the forked repo
    - issue a PR
    - PR gets a milestone
