@@ -20,4 +20,6 @@ function fix-gitstuff ([Parameter(Mandatory = $true)][string]$Branch, [Parameter
 }
 ```
 
-Then, for example, `fix-gitstuff -Branch sanderstad:Invoke-DbaLogShippingRecovery -File 'functions/Invoke-DbaLogShippingRecovery.ps1'`
+Then, for example:
+
+`fix-gitstuff -Branch sanderstad:Invoke-DbaLogShippingRecovery -File 'functions/Invoke-DbaLogShippingRecovery.ps1'`
