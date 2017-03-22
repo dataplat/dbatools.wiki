@@ -128,6 +128,7 @@ function Get-Test
 ## ## Debugging messages
 
 Finally, the lower Levels are for debugging purposes only. Feel free to add them wherever it may be convenient to have some information written for debugging purposes but no pretext for even verbose output. Truly, this only exists for log purposes.
+Also information that is directly development-related (such as immediate SQL statements that will be sent to the SQL server) and of no immediate interest to a user should be written to debug channels only. In that case, it is appropriate to write _two_ messages. One (on the verbose side) for the action being taken in humanly understandable text and one (on the debug side, e.g. _System_ or _Debug_) for the actual technical step taken.
 
 # # Minimum usage
 
