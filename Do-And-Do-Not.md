@@ -70,4 +70,4 @@
 
 * [There is no need to write empty keywords in advanced functions if they are not used (`begin`,`process`,`end`)](https://trello.com/c/NYtu5JUJ/40-do-we-want-to-use-an-empty-begin-and-empty-end-in-advanced-functions-when-we-have-no-code-to-place-in-the-script-block-please-le)
 
-* [When returning data from SQL Server's various date and time objects, the `DbaTime` `DbaDateTime` `DbaDate` `DbaTimeSpan` types can be used to match the relevant type in SQL Server]()
+* [When returning data from SQL Server's various date and time objects, the `DbaTime` `DbaDateTime` `DbaDate` `DbaTimeSpan` types can be used to match the relevant type in SQL Server](https://trello.com/c/GCDR8xiJ/51-managing-timespan-objects-what-about-with-timespans-that-have-like-24-too-many-decimal-places-can-we-write-a-function-to-truncat)
