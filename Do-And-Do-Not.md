@@ -30,7 +30,7 @@
     ```
 * [For encapsulating input please use double quotes in PowerShell any output should have bracket escaped values.](https://trello.com/c/rXl5jFf2/19-code-verbosity-quotes-when-not-required-semicolons-anything-else-that-doesnt-fit-in-name-usage)
 
-*[Avoid continuation marks (backticks) in code if at all possible.](https://trello.com/c/Xja13fUY/20-do-we-have-guidelines-for-consistent-use-of-one-liner)s
+*[Avoid continuation marks (backticks) in code if at all possible.](https://trello.com/c/Xja13fUY/20-do-we-have-guidelines-for-consistent-use-of-one-liners)
 
 * [Do not indent BEGIN, PROCESS, or END in advanced functions.](https://trello.com/c/yaHYu157/7-how-to-properly-space-for-begin-process-end-0-spaces-from-the-left-line-spacing-can-be-ambiguous-when-using-single-line-scriptbl)
 
