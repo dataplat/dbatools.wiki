@@ -14,7 +14,7 @@
 
 * [When supressing output using null types, use chained assignment.](https://trello.com/c/zraES2j3/43-null-name-f-some-string-vs-name-f-some-string-out-null)
   * eg. `$null = $result = Command-WhichProducedOutputWhenAssigned`
-  
+
 * [Avoid Write-Output, instead return useful objects closest to the value type of the target](https://trello.com/c/fWiKta1O/15-do-we-write-output-immediately-instead-of-gathering-results-and-waiting-until-the-end-of-the-function-to-return-them)
 
 * [If you need to initialize a value, use $null and avoid values such as a blank string](https://trello.com/c/pvvSrLw7/38-use-null-instead-of-unless-otherwise-required-ie-in-a-pscustomobject-database-vs-database-null)
@@ -30,7 +30,7 @@
     ```
 * [For encapsulating input please use double quotes in PowerShell any output should have bracket escaped values.](https://trello.com/c/rXl5jFf2/19-code-verbosity-quotes-when-not-required-semicolons-anything-else-that-doesnt-fit-in-name-usage)
 
-*[Avoid continuation marks (backticks) in code if at all possible.](https://trello.com/c/Xja13fUY/20-do-we-have-guidelines-for-consistent-use-of-one-liners)
+* [Avoid continuation marks (backticks) in code if at all possible.](https://trello.com/c/Xja13fUY/20-do-we-have-guidelines-for-consistent-use-of-one-liners)
 
 * [Do not indent BEGIN, PROCESS, or END in advanced functions.](https://trello.com/c/yaHYu157/7-how-to-properly-space-for-begin-process-end-0-spaces-from-the-left-line-spacing-can-be-ambiguous-when-using-single-line-scriptbl)
 
