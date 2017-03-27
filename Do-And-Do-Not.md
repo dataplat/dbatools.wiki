@@ -41,7 +41,7 @@
     * Process block keyword (begin, process, end)
 
   * Pascal:
-    * Comment help keywords (.Example, .Synoposis)
+    * Comment help keywords (.Example, .Synopsis)
     * Package or modules 
     * Class
     * Exception
