@@ -13,3 +13,6 @@
 
 **Messaging System**
 * [[Implementing the messaging system]]
+
+**Restore Functionality**
+* [[Restore DbaDatabase function overview]]
