@@ -14,7 +14,8 @@ The core functions are:
 * Test-DbaLsnChain
 * Test-DbaRestoreVersion
 * Restore-DbFromFilteredArray
-It' a rapidly moving target atm, so this documentation may be out of date. If you find any discrepancies then please feel free to ping me on one of there:
+
+This is a rapidly moving target atm, so this documentation may be out of date. If you find any discrepancies or something doesn't make sense then please feel free to ping me on one of these channels:
 
 * Slack - https://dbatools.io/slack/ - @stuart-moore
 * Twitter - @napalmgram
