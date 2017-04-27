@@ -9,7 +9,7 @@ The core functions are:
 * Get-OlaHRestoreFile
 * Get-XpDirTreeRestoreFile
 * Get-DirectoryRestoreFile
-* Get-FilteredRestoreFiles
+* [Get-FilteredRestoreFiles](https://github.com/sqlcollaborative/dbatools/wiki/Get-FilteredRestoreFiles)
 * Read-DbaBackupHeader
 * Test-DbaLsnChain
 * Test-DbaRestoreVersion
