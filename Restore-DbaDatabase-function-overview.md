@@ -5,7 +5,7 @@ A picture is probably the easiest way to show the structure:
 ![Restore function flow](https://stuart-moore.com/wp-content/uploads/2017/04/Restore-flow1.png)
 
 The core functions are:
-* Restore-DbaDatabase
+* [Restore-DbaDatabase](https://github.com/sqlcollaborative/dbatools/wiki/Restore-DbaDatabase)
 * Get-OlaHRestoreFile
 * Get-XpDirTreeRestoreFile
 * Get-DirectoryRestoreFile
