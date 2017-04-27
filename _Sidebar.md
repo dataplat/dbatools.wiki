@@ -10,3 +10,6 @@
 
 **Automated Testing**
 * [[AppVeyor and Pester]]
+
+**Messaging System**
+* [[Implementing the messaging system]]
