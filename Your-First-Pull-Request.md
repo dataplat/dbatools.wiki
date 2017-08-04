@@ -4,7 +4,7 @@ Here are 8 basic steps to submitting a pull request, which is essentially asking
 <li>Create a github account then download and install <a href="https://desktop.github.com/">GitHub Desktop</a></li>
 <li>Fork the dbatools repository</li>
 <li>Open your fork in GitHub Desktop</li>
-<li>Create a branch</li>
+<li>Create a branch based on the development branch</li>
 <li>Publish your branch</li>
 <li>Code up a storm</li>
 <li>Commit your code to your local repository</li>
