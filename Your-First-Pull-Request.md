@@ -35,7 +35,7 @@ Now you have to download your fork so that you can begin to make changes. Go to 
 Remember that where ever you save the project, you will need to import the module from there (ex. <strong>Import-Module C:\GitHub\dbatools\dbatools.psd1</strong>). If you already have dbatools installed, consider uninstalling/deleting it so that you don't get confused.
 
 <h4>Change your base</h4>
-Now that the repo has been cloned, ensure you're starting from the proper branch. We recommend developing from the **sqlcollaborative/development** branch because that has the latest changes. The master branch only gets updated once a month. The development branch will also be the branch that you submit your Pull Requests to.
+Now that the repo has been cloned, ensure you're starting from the proper branch. We recommend developing from the <strong>sqlcollaborative/development</strong> branch because that has the latest changes. The master branch only gets updated once a month. The development branch will also be the branch that you submit your Pull Requests to.
 
 <a href="https://dbatools.io/wp-content/uploads/2016/10/4-changebase.png"><img src="https://dbatools.io/wp-content/uploads/2016/10/4-changebase.png" alt="2" style="max-width=500px;max-height=600px;"  class="aligncenter size-medium wp-image-932" /></a>
 
@@ -64,7 +64,7 @@ Basically, this is what you'll do if you're working on a new command
 Truth is, it's subjective how often you commit. Sometimes we commit just a few lines, sometimes we commit huge chunks. <a href="http://stackoverflow.com/questions/1039817/git-commit-frequency">This StackOverflow discussion</a> suggests one commit per "logically separate changeset". Other people say do it more often. It's up to you.
 
 <h4>But First</h4>
-As mentioned earlier, when you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which [requires command line knowledge](https://github.com/sqlcollaborative/dbatools/wiki/uncommit-psd1)). 
+As mentioned earlier, when you are working on a new command, you will need to modify your local **dbatools.psd1** so that your new command will be exported. Please <strong>do not commit the dbatools.psd1</strong> or the Pull Request will be refused until dbatools.psd1 has been removed (which <a href="https://github.com/sqlcollaborative/dbatools/wiki/uncommit-psd1">requires command line knowledge</a>). 
 
 To avoid committing the psd1, you can either discard the changes (but you'll have to put them back) or simply uncheck the box and don't commit it.
 
