@@ -13,7 +13,7 @@ Help us growing dbatools to be the best! There are several areas to do so:
 If you wanna help reaching 1.0
    - Standardize param names (@wsmelton)
    - Create tests for existing functions (@cl and @niphlod)
-   - Review existing function documentation (@alevyinroc or @gbarsley)
+   - Review existing function documentation (@alevyinroc or @gbargsley)
    - Prepare for 1.0 with "code style" (Bill of Health, more on that later)
 
 We strive to make any area "doubtless": in any case, the Slack channel is pretty active and every area has one (or more) volunteers to refer to in case of doubts.
