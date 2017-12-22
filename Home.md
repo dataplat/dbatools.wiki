@@ -1,7 +1,7 @@
 Here, we'll help you understand how to contribute to the project, and talk about fun stuff like styles and guidelines.
 
 ## Refresh early and often
-We're only working with like 5 basic files in this repo so there' potential for merge conflicts. Please merge early and often.
+We're only working with like 5 basic files in this repo so there' potential for merge conflicts. Please sync early and often.
 
 ## Contributing
 So first, about contributing. We have a detailed [contributing.md](https://github.com/sqlcollaborative/dbatools/blob/master/contributing.md) that you should read. It will answer your questions. But if you're tl;dr, here are the basics:
