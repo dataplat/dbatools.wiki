@@ -5,7 +5,7 @@ There are several ways to contribute:
  - Create new commands (PowerShell/T-SQL knowledge required)
  - Report bugs (everyone can do it)
  - Tests (Pester knowledge required)
- - Documentation: functions, website, this guide, everything can be improved (Everyone can do it)
+ - Documentation: functions, website, this guide, everything can be improved (everyone can)
  - Code review (PowerShell/T-SQL knowledge required)
 
 If you wanna help reaching 1.0
