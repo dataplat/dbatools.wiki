@@ -1,14 +1,12 @@
-This is a draft for a new "contributing.md" which describes better how to help dbatools with newer "areas of interest"
-There are a lot of TODOs I'm sure we already have guides/wikis/articles written about and it needs to be merged with what of the current "contributing.md" is still deemed current.
-
 # Contributing
-Let's sum this up saying any help is welcome. We're slowly getting ready for the 1.0 release.
-Help us growing dbatools to be the best! There are several areas to do so:
+Let's sum this up saying that we'd love your help. We're slowly getting ready for the 1.0 release albeit a bit too slowly!
+
+There are several ways to contribute:
  - Create new commands (PowerShell/T-SQL knowledge required)
  - Report bugs (everyone can do it)
  - Tests (Pester knowledge required)
+ - Documentation: functions, website, this guide, everything can be improved (Everyone can do it)
  - Code review (PowerShell/T-SQL knowledge required)
- - Documentation ... functions, website, this guide, everything can be improved (Everyone can do it)
 
 If you wanna help reaching 1.0
    - Standardize param names (@wsmelton)
@@ -16,7 +14,7 @@ If you wanna help reaching 1.0
    - Review existing function documentation (@alevyinroc or @gbargsley)
    - Prepare for 1.0 with "code style" (Bill of Health, more on that later)
 
-We strive to make any area "doubtless": in any case, the Slack channel is pretty active and every area has one (or more) volunteers to refer to in case of doubts.
+We strive to make any area doubtless. In any case, the Slack channel is pretty active and every area has one (or more) volunteers to refer to in case of doubts.
 
 ## Documentation
 Documentation is really the area we welcome any help possible. The documentation refers to both the CBH (Comment Based Help) and the [website documentation](https://dbatools.io/functions). The CBH documentation is included with each command and is the content you see when you run `Get-Help Function-Name`. If any of that content is not clear enough or if the examples in the functions are not working, you should say so (e.g. raise an issue on GitHub or comment in Slack). Even if you are a casual user or a PowerShell newbie, we need your angle to make it as straight forward and clear as possible.
@@ -30,6 +28,20 @@ Start out reviewing the [list of functions on the website](https://dbatools.io/f
 ## Fix Bugs
 TODO: do we have an "how to open a PR" guide somewhere ?
 [Open a PR](https://GitHub.com/sqlcollaborative/dbatools/pulls) targeting ideally just one ps1 file (the PR needs to target the *development* branch), with the name of the function being fixed as a title. Everyone will chime in reviewing the code and either approve the PR or request changes. The more targeted and focused the PR, the easier to merge, the fastest to go into the next release. Keep them as simple as possible to speed up the process.
+
+## Standardize Parameters and Variables
+As a reference: when we refer to parameters these are the `$SqlInstance` type variables within the `param()` block that allow a function to accept input. A variable will be any `$whateverName` used within a function's code.
+
+We chose to follow the standards below when creating parameters and variables for a function:
+
+1) Any variable used in the parameter block must have first letter of each word capitalized. (e.g. `$SqlInstance`, `$ExcludeLogin`)
+2) Any variable used in the parameter block **is required** to be singular.
+3) Any variable not part of the parameter block, that is multiple words, will follow the camelCase format. (e.g. `$currentLogin`, `$dbLogin`)
+4) Refrain from using single character variable names (e.g. `$i` or `$x`). Try to make them "readable" in the sense that if someone sees the variable name they can get a hint what it presents (e.g. `$db`, `$operatorName`).
+
+When you are working with "objects" in SQL Server, say with databases, what variable name you use should be based on what operation you are doing. You can find examples of various situations in the current code of the module to see more detailed examples. As an example: in situations where you are looping over the databases for an instance, try to use a plural variable name for the collection and then single or abbreviated name in the loop for each object of that collection. e.g. `foreach ($db in $databases) {...`.
+
+If you have any questions around the above do not hesitate to ask in Slack.
 
 ## Tests
 Remember that tests are needed to make sure dbatools code behaves properly. The ultimate goal is for any user to be able to run dbatools' tests within their environment and, depending on the result, be sure everything works as expected. Dbatools works on a matrix of environments that will hardly be fully covered by a Continuous Integration system. That being said, we have AppVeyor (see later) set up to run at each and every commit.
@@ -74,19 +86,6 @@ If you want to start contributing new tests, choose the ones with no coverage. Y
 
 TODO: rewrite manual.pester.ps1 to show coverage, too
 
-## Standardize Parameters and Variables
-As a reference: when we refer to parameters these are the `$SqlInstance` type variables within the `param()` block that allow a function to accept input. A variable will be any `$whateverName` used within a function's code.
-
-We chose to follow the standards below when creating parameters and variables for a function:
-
-1) Any variable used in the parameter block must have first letter of each word capitalized. (e.g. `$SqlInstance`, `$ExcludeLogin`)
-2) Any variable used in the parameter block **is required** to be singular.
-3) Any variable not part of the parameter block, that is multiple words, will follow the camelCase format. (e.g. `$currentLogin`, `$dbLogin`)
-4) Refrain from using single character variable names (e.g. `$i` or `$x`). Try to make them "readable" in the sense that if someone sees the variable name they can get a hint what it presents (e.g. `$db`, `$operatorName`).
-
-When you are working with "objects" in SQL Server, say with databases, what variable name you use should be based on what operation you are doing. You can find examples of various situations in the current code of the module to see more detailed examples. As an example: in situations where you are looping over the databases for an instance, try to use a plural variable name for the collection and then single or abbreviated name in the loop for each object of that collection. e.g. `foreach ($db in $databases) {...`.
-
-If you have any questions around the above do not hesitate to ask in Slack.
 
 ## Bill of Health
 
