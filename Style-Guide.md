@@ -6,7 +6,7 @@ The GitHub repo, <a href="https://github.com/sqlcollaborative/dbatools-templates
 <h1>Get familiar with the current code</h1>
 The code structure is as follows:
 <ul>
-  <li><a href="https://github.com/ctrlbold/dbatools/">dbatools\</a>
+  <li><a href="https://github.com/sqlcollaborative/dbatools/">dbatools\</a>
     <ul>
       <li>functions\<br>
         <ul>
