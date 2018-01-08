@@ -56,7 +56,7 @@ If you have to pick between Azure and SQL Server, please do choose Azure, and en
 
 Also, remember that this module is intended for migrations and hence older systems, so **PowerShell v3** is the base that we'll be using to program. Some modern methods and cmdlets won't be available to you, but it's a really solid version that still supports a ton. 
 
-Often times, clusters have to be handled differently. Try to test your command against a cluster if you've got access. If not, we're working on things with Jenkins to help automate testing.
+Often times, clusters have to be handled differently. Try to test your command against a cluster if you've got access. 
 
 <h1>Program Thoroughly and Optimistically</h1>
 Does the user need a table to be created? Create it for them and populate the database name (dbatools) and table names with defaults. 
