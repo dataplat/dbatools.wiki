@@ -27,7 +27,7 @@ Start out reviewing the [list of functions on the website](https://dbatools.io/f
 [Open a new issue](https://GitHub.com/sqlcollaborative/dbatools/issues/new) on GitHub and fill in all the details. The title should report the affected function, followed by a brief description (e.g. _Get-DbaDatabase - Add property x to default view_). The provided template holds most of the details coders need to fix the issue.
 
 ## Fix Bugs
-TODO: do we have an "how to open a PR" guide somewhere ?
+We have a [step-by-step guide](https://dbatools.io/firstpull) if you don't know Github enough.
 [Open a PR](https://GitHub.com/sqlcollaborative/dbatools/pulls) targeting ideally just one ps1 file (the PR needs to target the *development* branch), with the name of the function being fixed as a title. Everyone will chime in reviewing the code and either approve the PR or request changes. The more targeted and focused the PR, the easier to merge, the fastest to go into the next release. Keep them as simple as possible to speed up the process.
 
 ## Standardize Parameters and Variables
@@ -42,7 +42,7 @@ We chose to follow the standards below when creating parameters and variables fo
 
 When you are working with "objects" in SQL Server, say with databases, what variable name you use should be based on what operation you are doing. You can find examples of various situations in the current code of the module to see more detailed examples. As an example: in situations where you are looping over the databases for an instance, try to use a plural variable name for the collection and then single or abbreviated name in the loop for each object of that collection. e.g. `foreach ($db in $databases) {...`.
 
-If you have any questions around the above do not hesitate to ask in Slack.
+[This page](https://github.com/sqlcollaborative/dbatools/wiki/Standard-Documentation) sums up what we currently use. We aim at standardizing and reducing to a set of self-documenting and reusable parameters. If you have any questions around the above do not hesitate to ask in Slack.
 
 ## Tests
 Remember that tests are needed to make sure dbatools code behaves properly. The ultimate goal is for any user to be able to run dbatools' tests within their environment and, depending on the result, be sure everything works as expected. Dbatools works on a matrix of environments that will hardly be fully covered by a Continuous Integration system. That being said, we have AppVeyor (see later) set up to run at each and every commit.
@@ -85,8 +85,6 @@ A recent introduction in our CI pipeline is code coverage. [Dbatools' CodeCov](h
 
 If you want to start contributing new tests, choose the ones with no coverage. You can also inspect functions with low coverage and improve existing tests (https://dbatools.io/improving-tests/)
 
-TODO: rewrite manual.pester.ps1 to show coverage, too
-
 
 ## Bill of Health
 
@@ -95,5 +93,3 @@ In order to reach 1.0, on top of everything discussed above, we choose to wait f
 When each and every function is healthy enough, the module itself will be ready for 1.0 release. We may continue to use the same approach (with different checks) for later releases.
 
 There are a few checks which need a core developer to manually sign off the "check", but there are a lot everyone else can fix too, namely ScriptAnalyzer and CodeCoverage.
-
-TODO: copy documentation for manually signing off checks from https://GitHub.com/sqlcollaborative/dbatools-progressmanagement
