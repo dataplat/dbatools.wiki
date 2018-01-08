@@ -10,10 +10,8 @@ The code structure is as follows:
     <ul>
       <li>functions\<br>
         <ul>
-          <li>Copy-SqlDatabase.ps1</li>
-          <li>Copy-SqlLogin.ps1</li>
-          <li>DynamicParams.ps1</li>
-          <li>SharedFunctions.ps1</li>
+          <li>Copy-DbaDatabase.ps1</li>
+          <li>Copy-DbaLogin.ps1</li>
           <li>…</li>
         </ul>
       </li>
@@ -30,24 +28,15 @@ The code structure is as follows:
   </li>
 </ul>
 
-`DynamicParams.ps1` stores all of the `DynamicParameters`. These are all of the functions that provide tab completion. Tab completion/dynamic parameters look like this:
-
-<img src="https://dbatools.io/wp-content/uploads/2016/05/dropdown.gif" alt="dropdown"/>
-
-`SharedFunctions.ps1` are functions that are shared between the commands like `Copy-SqlDatabase`, etc. 
-
-We suggest examining both of these files to see what's available to you. Also, recall there's TONS of code for you to copy/paste from, and you're encouraged to do so. If you're duplicating any functionality, just look at similar functions and copy/paste away.
-
 <h1>This is important</h1>
 In order to get your function to access the shared environment that dbatools creates, you must do the following.
 
 <ul><li>Create your `.ps1` file from the template mentioned above and place it in the functions directory</li>
-<li>Add the function to `dbatools.psd1` with the rest of the functions in `FunctionsToExport=@()`</li>
-<li>Reload the module: `Import-Module .\dbatools.psd1 -Force`</li></ul>
+<li>Reload the module: `Import-Module .\dbatools.psm1 -Force`</li></ul>
 
-This will allow your function to access all the other functions in `SharedFunctions.ps1` that are not exported such as `Connect-SqlServer`.
+This will allow your function to access our internal functions such as `Connect-SqlInstance` until we add it ourselves to the psd1 file.
 
-Note that the `.psd1` <strong>should not</strong> be included in your pull request because it causes conflicts. We will take care of adding your function to the `psd1`.
+Note that the `.psd1` <strong>should never</strong> be included in your pull request because it causes conflicts. 
 
 <h1>Minimum requirements</h1>
 One source of pride for this project is that it works on most systems. We at least try to make it work on SQL Server 2000, though sometimes it's not possible. SQL Server 2005 and above usually works well. 
@@ -78,4 +67,4 @@ We also use T-SQL when we need to work with FileGroups. This is because SMO slow
 Do not require the user to load SQLPS or the new awesome version of SQLPS, SqlServer. This is for a number of reasons, but <a href="https://blog.netnerds.net/2016/03/can-we-get-these-3-sqlps-issues-fixed-before-sql-server-2016-rtms/">here's three</a>. Remember, we program for the lowest common denominator and expect that the user is running old versions of things.
 
 <h1>Got Questions?</h1>
-We're available in the <a href="/slack">Slack</a> channel #dbatools and via email (clemaire@gmail.com)
+We're available in the <a href="https://dbatools.io/slack">Slack</a> channel #dbatools and via email (clemaire@gmail.com)
