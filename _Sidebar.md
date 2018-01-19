@@ -14,7 +14,7 @@
 * [[Testing & QA]]
 
 **Automated Testing**
-* [[AppVeyor and Pester]]
+* [[Appveyor and tests | Home#appveyor-setup]]
 
 **Restore Functionality**
 * [[Restore DbaDatabase function overview]]
