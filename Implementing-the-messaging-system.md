@@ -49,7 +49,7 @@ Write-Message -Level Warning -Message "Failed to access XYZ. Continuing but will
 ```
 As shown in the example, this is usually used when a function fails to access supplementary data.
 
-This is *not* intended for use when something crippling happens, something you'd sop the function or skip processing the current input item over! See the guide on flow control and `Stop-Function` for details on how to handle that.
+This is *not* intended for use when something crippling happens, something you'd stop the function or skip processing the current input item over! See the guide on flow control and `Stop-Function` for details on how to handle that.
 
 ## ## When to directly contact the user
 
