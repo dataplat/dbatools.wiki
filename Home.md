@@ -62,10 +62,11 @@ TODO: how to run tests in your environment, tests\manual.pester.ps1
 
 ### AppVeyor setup
 
-AppVeyor is hooked up to test any commit, including PRs. Each commit triggers 4 builds, each referred to as a "scenario":
+AppVeyor is hooked up to test any commit, including PRs. Each commit triggers 5 builds, each referred to as a "scenario":
  - 2008R2 : a server with a single SQL Server 2008 R2 Express Edition instance available ($script:instance1)
  - 2016 : a server with a single SQL Server 2016 Developer Edition instance available ($script:instance2)
  - 2016_service: used to test service restarts
+ - 2016_2017 : a server with two instances available, 2016 and 2017 Developer Edition
  - default: a server with two instances available, one SQL Server 2008 R2 Express Edition and a SQL Server 2016 Developer Edition
 
 Builds are split among "scenario"(s) because not every test requires everything to be up and running, and resources on AppVeyor are constrained.
@@ -73,10 +74,10 @@ Builds are split among "scenario"(s) because not every test requires everything 
 Ideally:
  1) Whenever possible, write UnitTests.
  2) You should write IntegrationTests ideally running in **EITHER** the 2008R2 or the 2016 "scenario".
- 3) Default is the most resource constrained and is left to run the Copy-* commands; which are the only ones **needing** two active instances.
- 4) If you want to write tests that target **BOTH** 2008R2 and 2016, try to avoid writing tests that need both instances to be active at the same time.
+ 3) Default and 216_2017 are the most resource constrained and are left to run the Copy-* commands which are the only ones **needing** two active instances.
+ 4) If you want to write tests that, e.g, target **BOTH** 2008R2 and 2016, try to avoid writing tests that need both instances to be active at the same time.
 
-AppVeyor is set up to recognize what "scenario" is required by your test, simply inspecting for the presence of "$script:instance1" and/or "$script:instance2". If you need to fall into case (4), write two test files, e.g. _Get-DbaFoo.first.Tests.ps1 (targeting $script:instance1 only) and _Get-DbaFoo.second.Tests.ps1_ (targeting $script:instance2 only). If you don't want to wait for the entire test suite to run (i.e. you need to run only Get-DbaFoo on AppVeyor), you can use a "magic command" within the commit message, namely `(do Get-DbaFoo)` . This will run only test files within the test folder matching this mask `tests\*Get-DbaFoo*.Tests.ps1`.
+AppVeyor is set up to recognize what "scenario" is required by your test, simply inspecting for the presence of combinations of "$script:instance1", "$script:instance2" and "$script:instance3". If you need to fall into case (4), write two test files, e.g. _Get-DbaFoo.first.Tests.ps1 (targeting $script:instance1 only) and _Get-DbaFoo.second.Tests.ps1_ (targeting $script:instance2 only). If you don't want to wait for the entire test suite to run (i.e. you need to run only Get-DbaFoo on AppVeyor), you can use a "magic command" within the commit message, namely `(do Get-DbaFoo)` . This will run only test files within the test folder matching this mask `tests\*Get-DbaFoo*.Tests.ps1`.
 
 TODO: how to run your own AppVeyor before pushing a PR
 
