@@ -1,26 +1,7 @@
-**Start Here**
-* [[Do And Do Not]]
+* [[standards]]
 * [[Implementing the messaging system]]
+
+**GitHub and Git**
 * [[Getting Started with GitHub]]
 * [[Your First Pull Request]]
-* [[Fix PR with too many files]]
-* [[Removing a file from your PR]]
-* [[Style Guide]]
-* [[Standardization]]
-* [[Standard Documentation]]
-* [[Removing a file from your PR]] 
-
-**Quality Control**
-* [[Testing & QA]]
-
-**Automated Testing**
-* [[Appveyor and tests | Home#appveyor-setup]]
-
-**Restore Functionality**
-* [[Restore DbaDatabase function overview]]
-
-**Transparency**
-* [[Creating a new release]]
-* [[Get FilteredRestoreFiles]]
-* [[Restore DbaDatabase]]
-* [[Restore DbaDatabase function overview]]
+* [[Remove a file from your PR]]
