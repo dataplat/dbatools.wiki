@@ -1,5 +1,6 @@
 * [[standards]]
 * [[Implementing the messaging system]]
+* [[Module Cleanup]]
 
 **GitHub and Git**
 * [[Getting Started with GitHub]]
