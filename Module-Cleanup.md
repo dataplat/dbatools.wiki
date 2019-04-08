@@ -1,6 +1,7 @@
 Author: wsuhoey (John Hohengarten)
 
 Script for cleaning up all older versions of the module and updating your machine to the latest release.
+
 Caveats/Known Issues:
 * Behaves oddly if multiple older versions are installed (this script works ideally with only one version installed).
 * Does not consider or check if DBAChecks module is installed, which might have a specific required or minimum version of dbatools to be installed.
