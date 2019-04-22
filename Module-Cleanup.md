@@ -9,6 +9,7 @@ Script for cleaning up all older versions of the module and updating your machin
 
 ## Caveats/Known Issues:
 * Does *NOT* consider or check if [dbachecks](http://dbachecks.io) module is installed, which might have a specific dependency on a required or minimum version of dbatools to be installed.
+* If you have the latest version installed AND also have older versions installed, it will uninstall the older versions, but the messaging will still say "Updating to" the latest version.
 
 ## Script:
 ```powershell
