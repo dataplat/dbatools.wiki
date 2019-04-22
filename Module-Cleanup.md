@@ -37,7 +37,7 @@ if ( $currentVersion -lt $newVersion ) {
     Get-Module $module | Remove-Module
     Update-Module $module
 
-    foreach ($oldversion in $currentversion) {
+    foreach ($oldversion in $currentversion | Where-Object -Property Build -lt $newVersion.Build ) {
         Write-Output "Uninstalling old version $module $oldversion"
         Uninstall-Module $module -RequiredVersion $oldversion
     }
