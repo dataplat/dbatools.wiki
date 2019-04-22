@@ -1,37 +1,46 @@
-Author: wsuhoey (John Hohengarten)
+## Author:
+wsuhoey (John G Hohengarten)
 
+## Contributors:
+ben.thul (Ben Thul) for multiple old version logic. Thanks!
+
+## Purpose:
 Script for cleaning up all older versions of the module and updating your machine to the latest release.
 
-Caveats/Known Issues:
-* Behaves oddly if multiple older versions are installed (this script works ideally with only one version installed).
-* Does not consider or check if DBAChecks module is installed, which might have a specific required or minimum version of dbatools to be installed.
+## Caveats/Known Issues:
+* Does *NOT* consider or check if [dbachecks](http://dbachecks.io) module is installed, which might have a specific dependency on a required or minimum version of dbatools to be installed.
 
+## Script:
 ```powershell
-$currentVersion = Get-Module dbatools -ListAvailable | Select-Object -ExpandProperty Version
-$newVersion = Find-Module dbatools | Select-Object -ExpandProperty Version
+$module = "dbatools"
 
-Write-Output "The currently installed version of dbatools is $currentVersion"
-Write-Output "The latest version of dbatools in the PSGallery is $newVersion"
+[array]$currentVersion = Get-Module $module -ListAvailable | Select-Object -ExpandProperty Version
+$newVersion = Find-Module $module | Select-Object -ExpandProperty Version
+
+Write-Output "The currently installed version(s) of $module is $currentVersion"
+Write-Output "The latest version of $module in the PSGallery is $newVersion"
 
 <#
     # check what latest version is in PSGallery, full results
-    Find-Module dbatools
+    Find-Module $module
 #>
 <#
     # check what latest version is in PSGallery
-    Find-Module dbatools | Select-Object Version, PublishedDate
+    Find-Module $module | Select-Object Version, PublishedDate
 #>
 
 if ( $currentVersion -lt $newVersion ) {
-    Write-Output "New version of dbatools detected...`nWARNING: Finding and killing all other instances of powershell.exe and powershell_ise.exe to prevent uninstall issues later due to being in-use. (This could impact Agent Jobs if run on a server)"
+    Write-Output "New version of $module in PSGallery detected...`nWARNING: Finding and killing all other instances of powershell.exe and powershell_ise.exe to prevent uninstall issues later due to being in-use. (This could impact Agent Jobs if run on a server)"
 
     Get-Process PowerShell* | Where-Object Id -NE $PID | ForEach-Object { Stop-Process -Confirm $_ }
-    Write-Output "Now updating to $newVersion..."
-    Get-Module dbatools | Remove-Module
-    Update-Module dbatools
+    Write-Output "Now updating $module to $newVersion..."
+    Get-Module $module | Remove-Module
+    Update-Module $module
 
-    Write-Output "Uninstalling old version $currentVersion"
-    Uninstall-Module dbatools -RequiredVersion $currentVersion
+    foreach ($oldversion in $currentversion) {
+        Write-Output "Uninstalling old version $module $oldversion"
+        Uninstall-Module $module -RequiredVersion $oldversion
+    }
 
     Write-Output "Update completed!"
     Write-Output "Recommended to exit this powershell.exe or powershell_ise.exe"
