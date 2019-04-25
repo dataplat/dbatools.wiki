@@ -1,5 +1,5 @@
 ## Author:
-wsuhoey (John G Hohengarten)
+@wsuhoey (John G Hohengarten)
 
 ## Contributors:
 For the logic of finding other powershell instances:
