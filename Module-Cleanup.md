@@ -2,50 +2,85 @@
 wsuhoey (John G Hohengarten)
 
 ## Contributors:
-ben.thul (Ben Thul) for multiple old version logic. Thanks!
+For the logic of finding other powershell instances:
+
+	@kilasuit (@ryanyates1990)
+
+	@ck for the foreach logic for skipping task if no processes return
+
+	@wsmelton for the powershell* part
+
+ben.thul (Ben Thul) for multiple old version logic via [array] and foreach. Thanks!
 
 ## Purpose:
 Script for cleaning up all older versions of the module and updating your machine to the latest release.
 
+Note that you can use this script for ANY module in the PSGallery, by just adjusting the `$module` variable.
+
 ## Caveats/Known Issues:
 * Does *NOT* consider or check if [dbachecks](http://dbachecks.io) module is installed, which might have a specific dependency on a required or minimum version of dbatools to be installed.
-* If you have the latest version installed AND also have older versions installed, it will uninstall the older versions, but the messaging will still say "Updating to" the latest version.
 
 ## Script:
 ```powershell
 $module = "dbatools"
 
-[array]$currentVersion = Get-Module $module -ListAvailable | Select-Object -ExpandProperty Version
-$newVersion = Find-Module $module | Select-Object -ExpandProperty Version
+[array]$installedversion = Get-Module $module -ListAvailable | Select-Object Version
+Write-Host "The currently installed version(s) of $module is" $installedversion.Version
 
-Write-Output "The currently installed version(s) of $module is $currentVersion"
-Write-Output "The latest version of $module in the PSGallery is $newVersion"
+#Find-Module $module # check what latest version is in PSGallery, full results
+#Find-Module $module | Select-Object Version, PublishedDate # check what latest version is in PSGallery
 
-<#
-    # check what latest version is in PSGallery, full results
-    Find-Module $module
-#>
-<#
-    # check what latest version is in PSGallery
-    Find-Module $module | Select-Object Version, PublishedDate
-#>
+$newestversion = Find-Module $module | Select-Object Version
+Write-Host "The latest version of $module in the PSGallery is" $newestversion.Version
 
-if ( $currentVersion -lt $newVersion ) {
-    Write-Output "New version of $module in PSGallery detected...`nWARNING: Finding and killing all other instances of powershell.exe and powershell_ise.exe to prevent uninstall issues later due to being in-use. (This could impact Agent Jobs if run on a server)"
+If ( $installedversion.Version -lt $newestversion.Version -and $installedversion.Version -eq $newestversion.Version )
+{
+	$olderversions = $installedversion | Where-Object Version -lt $newestversion.Version
+	Write-Host "You have the latest version of $module installed."
+	Write-Host "However, you ALSO have OLD versions $($olderversions.Version) installed, too."
 
-    Get-Process PowerShell* | Where-Object Id -NE $PID | ForEach-Object { Stop-Process -Confirm $_ }
-    Write-Output "Now updating $module to $newVersion..."
-    Get-Module $module | Remove-Module
-    Update-Module $module
+	Write-Host "WARNING: Finding and killing all other instances of powershell.exe and powershell_ise.exe to prevent uninstall issues later due to being in-use."
+	Write-Host "(This could impact Agent Jobs if run on a server that has PowerShell running)."
+	Get-Process powershell* | Where-Object Id -NE $PID | ForEach-Object { Stop-Process -Confirm $_ }
 
-    foreach ($oldversion in $currentversion | Where-Object -Property Build -lt $newVersion.Build ) {
-        Write-Output "Uninstalling old version $module $oldversion"
-        Uninstall-Module $module -RequiredVersion $oldversion
-    }
+	Get-Module $module | Remove-Module
 
-    Write-Output "Update completed!"
-    Write-Output "Recommended to exit this powershell.exe or powershell_ise.exe"
-} else {
-    Write-Output "No update needed."
+	Update-Module $module
+
+	foreach ( $oldversion in $olderversions )
+	{
+		Write-Host "Uninstalling old version $module $($oldversion.Version)"
+		Uninstall-Module $module -RequiredVersion $($oldversion.Version)
+	}
+	Write-Host "Cleanup of older $module versions completed!"
+	Write-Host "Recommended to exit this powershell.exe or powershell_ise.exe"
 }
+
+	elseif ( $installedversion.Version -lt $newestversion.Version -and !($installedversion.Version -eq $newestversion.Version) )
+	{
+		Write-Host "New version" $newestversion.Version "of $module detected..."
+
+		Write-Host "WARNING: Finding and killing all other instances of powershell.exe and powershell_ise.exe to prevent uninstall issues later due to being in-use."
+		Write-Host "(This could impact Agent Jobs if run on a server that has PowerShell running)."
+		Get-Process powershell* | Where-Object Id -NE $PID | ForEach-Object { Stop-Process -Confirm $_ }
+
+		Write-Host "Now updating $module to" $newestversion.Version "..."
+		Get-Module $module | Remove-Module
+		Update-Module $module
+
+		foreach ($oldversion in $installedversion )
+		{
+			Write-Host "Uninstalling old version $module $($oldversion.Version)"
+			Uninstall-Module $module -RequiredVersion $($oldversion.Version)
+		}
+		Write-Host "Update completed!"
+		Write-Host "Recommended to exit this powershell.exe or powershell_ise.exe"
+	}
+
+		ELSE
+		{
+			Write-Host "No update needed."
+		}
+
+Get-Module dbatools -ListAvailable
 ```
