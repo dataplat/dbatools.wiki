@@ -8,11 +8,11 @@ The rest being ...
 It will also automatically add a timestamp and the name of the function calling it to the message.
 
 Here's a simple example on how to use it:
-```PowerShell
+```powershell
 Write-Message -Level Verbose -Message "I'm an example message and will probably - but not necessarily - written to the verbose stream"
 ```
 
-# # The Levels of power
+## The Levels of power
 There are 10 Levels you can choose from when writing a message. dbatools-users can configure 9 of them as they please, controlling how much verbosity they want. Only the warning level cannot be altered by the user.
 
 By default, the first three levels are written to screen:
@@ -92,25 +92,25 @@ function Get-Test
         foreach ($Item in $InputObject)
         {
             Write-Message -Level VeryVerbose -Message "Processing $Item"
-            
+
             #region 1) Do Stuff
             Write-Message -Level Verbose -Message "Doing stuff with $Item"
             Do-Stuff $Item
             #endregion 1) Do Stuff
-            
+
             #region 2) Do more stuff
             Write-Message -Level Verbose -Message "Doing more stuff with $Item"
-            
+
             Write-Message -Level SomewhatVerbose -Message "Converting stuff"
             Convert-Stuff $item
-            
+
             Write-Message -Level SomewhatVerbose -Message "Waiting for stuff"
             Wait-ForStuff $item
-            
+
             Write-Message -Level SomewhatVerbose -Message "Removing stuff"
             Remove-Stuff $item
             #endregion 2) Do more stuff
-            
+
             #region 3) Finish doing stuff
             Write-Message -Level Verbose -Message "Finishing doing stuff with $Item"
             Close-Stuff $item

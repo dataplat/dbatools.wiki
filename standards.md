@@ -22,7 +22,9 @@
 
 ## Commands
 
-All of our public commands have the `Dba` prefix on the noun and are singular in name. We only utilize the approved verbs in PowerShell as well.
+All of our public commands have the `Dba` prefix on the noun and are singular in name.
+
+We only utilize the approved verbs in PowerShell.
 
 ## Parameters
 
