@@ -1,6 +1,7 @@
 * [[standards]]
 * [[Implementing the messaging system]]
 * [[Module Cleanup]]
+* [[Sync your fork with our repository (upstream)]]
 
 **GitHub and Git**
 * [[Getting Started with GitHub]]
