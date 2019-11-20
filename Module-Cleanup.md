@@ -1,4 +1,7 @@
-> We now include a revised version of this script with the module. You can find it under the base module path: `(Get-InstalledModule dbatools).InstalledLocation`
+## Update
+We now include a revised version of this script with the module. You can find it under the base module path: `(Get-InstalledModule dbatools).InstalledLocation`
+
+## Purpose
 
 We release new versions of the module frequently. The code below can be utilized for cleaning up the older versions of our module, and ensure you are on the latest release.
 
