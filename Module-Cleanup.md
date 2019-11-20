@@ -1,3 +1,5 @@
+> We now include a revised version of this script with the module. You can find it under the base module path: `(Get-InstalledModule dbatools).InstalledLocation`
+
 We release new versions of the module frequently. The code below can be utilized for cleaning up the older versions of our module, and ensure you are on the latest release.
 
 Note that you can use this script for ANY module in the PSGallery, by just adjusting the `$module` variable.
