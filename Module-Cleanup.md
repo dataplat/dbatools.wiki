@@ -1,5 +1,11 @@
 ## Update
-We now include a revised version of this script with the module. You can find it under the base module path: `(Get-InstalledModule dbatools).InstalledLocation` or by running the below one-liner in a new session:
+Starting with dbatools version 1.0.62, we now include a revised version of this script with the module.
+
+You can find it under the base module path:
+
+`(Get-InstalledModule dbatools).InstalledLocation`
+
+or by running the below one-liner in a new session:
 
 ```& "$((Get-InstalledModule dbatools).InstalledLocation)/cleanup.ps1"```
 
