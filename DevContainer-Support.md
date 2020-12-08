@@ -4,6 +4,18 @@ PR #6997 introduced the addition of [DevContainers](https://code.visualstudio.co
 
 > Note: If you are using Devcontainers for the first time on your machine with VS Code you should be prompted to install the required extensions and dependencies the first time you open our repository.
 
+## Prerequisites
+
+### Visual Studio Code
+
+- This can be used with stable or insider release
+- Docker Desktop must be installed on your machine
+- Docker extension for Code is helpful, but not required
+
+### GitHub Codespaces
+
+Your GitHub account added to the GitHub Codespaces beta program. This is controlled by GitHub.
+
 ## General environment info
 
 The `dockerfile` and `docker-compose` files within the `.devcontainer` provide exact details on what containers are built and how they are configured. This section is to provide a brief summary and call out a few particular details.
