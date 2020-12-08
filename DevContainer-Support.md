@@ -10,7 +10,7 @@ Docker Desktop must be installed and running for the Visual Studio Code use; whe
 
 Use of GitHub Codespaces is tied to your GitHub account being added to the beta program at this time (2020). It is unknown when/how this will be managed once it becomes generally available by GitHub. Once it does then you just ensure you have enabled/signed up for that feature under your GitHub account.
 
-## General environment info
+# General environment info
 
 The `dockerfile` and `docker-compose` files within the `.devcontainer` provide exact details on what containers are built and how they are configured. This section is to provide a brief summary and call out a few particular details.
 
@@ -22,7 +22,7 @@ There are three containers of SQL Server created. You can modify the base image 
 1. dbatools2
 1. dbatools3
 
-### Environment Variables
+## Environment Variables
 
 Environment variables have been added to provide an easier reference to the instances. `MY_SERVERS` list all three instances above. You can reference this in bash shell using `%MY_SERVERS%` or in PowerShell `$env:MY_SERVERS` to grab the names. Another variable also exists for the primary instance, dbatools1, that VS Code will join or be loaded into: `MY_SERVER`.
 
@@ -37,7 +37,7 @@ dbatools3
 PS /workspace> 
 ```
 
-### Login as
+## Login as
 
 All the images have the same `sa` password based on the environment variable value `SA_PASSWORD` so you can create one credential to use against all instances:
 
@@ -68,7 +68,11 @@ The SQL Server extension for VS Code can be utilized for a more ADS type access 
 
 ![image](https://user-images.githubusercontent.com/11204251/101502302-67f41a00-3936-11eb-9e7e-090620bb9e5b.png)
 
-## VS Code Remote Container Development
+# Test Framework
+
+The test framework we have for the module utilizes a `constants.ps1` file to set some session variables and get utilized within each test. This has been updated to detect whether it is running within GitHub Codespaces or VS Code Remote Container feature. This will allow you to run our tests for a given command within the secluded environment of a container.
+
+# VS Code Remote Container Development
 
 1. Clone our repository
 1. Reload VS Code (close, reopen; or utilize Command Palette option)
@@ -80,7 +84,7 @@ Being that VS Code reopens the workspace into the container you can either just 
 
 ![image](https://user-images.githubusercontent.com/11204251/100529812-a8260080-31b0-11eb-97aa-982ab03d033e.png)
 
-## GitHub Codespaces
+# GitHub Codespaces
 
 > Note this is in beta, so be aware miles may vary on experience
 
