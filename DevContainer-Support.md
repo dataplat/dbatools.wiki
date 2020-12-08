@@ -1,6 +1,6 @@
 # Introduction
 
-PR #6997 introduced the addition of [DevContainers](https://code.visualstudio.com/docs/remote/create-dev-container) support for our repository. This works with both VS Code (remote container development) and [GitHub Codespaces](https://github.com/features/codespaces).
+PR [sqlcollaborative/dbatools PR 6997](https://github.com/sqlcollaborative/dbatools/pull/6997) introduced the addition of [DevContainers](https://code.visualstudio.com/docs/remote/create-dev-container) support for our repository. This works with both VS Code (remote container development) and [GitHub Codespaces](https://github.com/features/codespaces).
 
 > Note: If you are using Devcontainers for the first time on your machine with VS Code you should be prompted to install the required extensions and dependencies the first time you open our repository.
 
@@ -70,7 +70,7 @@ The SQL Server extension for VS Code can be utilized for a more ADS type access 
 
 # Test Framework
 
-The test framework we have for the module utilizes a `constants.ps1` file to set some session variables and get utilized within each test. This has been updated to detect whether it is running within GitHub Codespaces or VS Code Remote Container feature. This will allow you to run our tests for a given command within the secluded environment of a container.
+An update has been made to our `constants.ps1` file via [PR 7022](https://github.com/sqlcollaborative/dbatools/pull/7022) that will allow you to run our tests framework against the SQL Server instances. We utilize the `constants.ps1` file to set some session variables (i.e., `$script:instance1`), and these are utilized within each Pester test. This will allow you to run our tests for a given command within the secluded environment of a container.
 
 # VS Code Remote Container Development
 
@@ -95,7 +95,7 @@ To test for GitHub Codespaces (requires your account has been added to the beta)
 1. Click `Open with Codespaces`
 1. Click `+ New codespace`
 
-When you first create the codespace it will go through to initialize the environment for Codespaces itself, and then begin building the container and starting it.
+When you first create the codespace,e it will initialize the environment for Codespaces itself, and then begin building the container.
 
 ![image](https://user-images.githubusercontent.com/11204251/100529870-2d111a00-31b1-11eb-9f4a-f87d2ea302e4.png)
 
