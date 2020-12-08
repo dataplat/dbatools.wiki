@@ -6,15 +6,9 @@ PR #6997 introduced the addition of [DevContainers](https://code.visualstudio.co
 
 ## Prerequisites
 
-### Visual Studio Code
+Docker Desktop must be installed and running for the Visual Studio Code use; whether you are using stable or insiders build.
 
-- This can be used with stable or insider release
-- Docker Desktop must be installed on your machine
-- Docker extension for Code is helpful, but not required
-
-### GitHub Codespaces
-
-Your GitHub account added to the GitHub Codespaces beta program. This is controlled by GitHub.
+Use of GitHub Codespaces is tied to your GitHub account being added to the beta program at this time (2020). It is unknown when/how this will be managed once it becomes generally available by GitHub. Once it does then you just ensure you have enabled/signed up for that feature under your GitHub account.
 
 ## General environment info
 
